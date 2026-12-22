@@ -1,0 +1,57 @@
+﻿{
+    "protocol":  "ROBDOENET-AUTONOMOUS-ASSISTANT-DUTY-72",
+    "selfSufficient":  true,
+    "licensorEntity":  "RobdoeNet.com",
+    "xyoLedgerAnchor":  "aiagency101.xyo",
+    "engineeredBy":  "robdoe",
+    "scriptSelfSha256":  "9e95e14661294b66fe870e5b575c413d9cf39f289371230a66ba874a08915656",
+    "timestampUtc":  "2026-12-22T20:55:57.7114005Z",
+    "region":  "AU_NSW_HORNSBY_33.7S_151.1E",
+    "kernels":  {
+                    "k1_thermostat7200":  {
+                                              "microSteps052":  26041,
+                                              "quantum":  6279,
+                                              "trigonalQuartz":  [
+                                                                     0.46559676,
+                                                                     -0.99922825,
+                                                                     0.53363149
+                                                                 ],
+                                              "slipSec":  9.7114,
+                                              "hash":  "8fb3f64753a582e235378d57bb1e5d88e4eeeec58195212aa35188ac3df01fd8"
+                                          },
+                    "k2_bipolarCelestial":  {
+                                                "lstDeg":  196.515789,
+                                                "crux":  {
+                                                             "Alt":  59.95757,
+                                                             "Ha":  9.86621,
+                                                             "Az":  188.90833
+                                                         },
+                                                "polaris":  {
+                                                                "Alt":  -34.38455,
+                                                                "Ha":  158.56123,
+                                                                "Az":  359.67408
+                                                            },
+                                                "hash":  "18bf15cb23421261b2ff122d271a2ddc3a49f30ed49f41eced106c3fa3a1ea97"
+                                            },
+                    "k3_entropolyR1":  {
+                                           "attractor":  "#:+#++#:+#+:#:+#++#@+#+:##+#+:#@+#+:#:+#+:#:+#+:#@+#++#:+#+:#:+#",
+                                           "metaEntropy":  3.816878,
+                                           "hash":  "523288123a1ccb43e1c75137e24521457acba1ad9db63792e5c7f63aa29c0ea0",
+                                           "cycle":  4
+                                       },
+                    "k4_chon72Channels":  {
+                                              "chakras":  52,
+                                              "merkleRoot":  "d694190e52faaec536b524e6eb086bd55c8c08e3895bf2de22ead9ceb31147f3",
+                                              "elements":  0.04,
+                                              "darkMatter":  0.96,
+                                              "totalChannels":  72,
+                                              "channels":  18,
+                                              "polarityGates":  2
+                                          }
+                },
+    "masterRootSha512":  "9543540281125536566277dbeb02cd5b52101bb029c4d6b8b79d807d2a7d2df571f5c624e9e1892507104e86a389577966f4957e0ad91087a20285b185b6cd72",
+    "masterRootSha256":  "d694190e52faaec536b524e6eb086bd55c8c08e3895bf2de22ead9ceb31147f3",
+    "ecdsaCurve":  "NIST-P384",
+    "ecdsaPublicKey":  "4543533330000000b85dc6fbae7f771f111b072f1501b470cf3472176f72f5cf9ede72bcbbd566b0367726cfe842a117f9cc96b1bad5fef17900f6798db56e0b7ec07e11134cf46cd81fd06949d0c1362897d9fddd80a38ceaaec4f2a0d30ae7ef4b706cce9690c8",
+    "ecdsaSignature":  "77c4e2cfaf629b4c76e8a90d86860b708364fddc763597a1f401c0eb10229b2dd3a91d207656071b0fdbc89436e43560dcf009d99e1503ff85ef6c71ff3c08f8e6d9f4e5e848b4371909612a138d1de69454584803d95b103ba8db1ff8b4ca38"
+}
