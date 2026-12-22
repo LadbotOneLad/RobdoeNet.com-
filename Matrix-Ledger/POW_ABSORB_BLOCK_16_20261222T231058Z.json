@@ -1,0 +1,18 @@
+﻿{
+    "policy":  "FORWARD_ONLY_ABSORB_ONLY_NEVER_DELETE",
+    "consensus":  "SHA256-PROOF-OF-WORK + ECDSA-P384",
+    "height":  16,
+    "timestampUtc":  "2026-12-22T23:10:58.6305412Z",
+    "licensorEntity":  "RobdoeNet.com",
+    "xyoLedgerAnchor":  "aiagency101.xyo",
+    "region":  "AU_NSW_HORNSBY_SHIRE_33.7S_151.1E",
+    "previousRoot256":  "8da2cfd1345071c7b26f06ff48217665266bda06b1a59e761a696fb7a8c727ae",
+    "difficultyZeros":  4,
+    "minedNonce":  64376,
+    "elapsedSec":  3.4997,
+    "hashRatePerSec":  18395,
+    "absorbedRoot256":  "00005663c58e4706807861f280032a75df193dc4556625a67499b893624bff6c",
+    "absorbedRoot512":  "5dfb4077914a419807b54586bc0e30ab55fa4844d3657d4ed482ebf6e19e501d15804394b210725ab7d85cb47dcc8cb79d6d4e494eb9ce0a68c52f3f216f50e0",
+    "ecdsaPublicKey":  "4543533330000000ca7f1b9ad416ab3627cef0d9eeaa3f3fab83abb705fc3f415e86d7674a1dd8f451fdb11dddb1eca0c86f9b6d932fa4afb75f311372103bd125e8d7507bb37eef5f0c7f5a73847b5c6ccc8ebb109a5753d0e1570f0f09f88ea5ef7b4d1be9bed2",
+    "ecdsaSignature":  "6441e2bd6326a1a1380240a245218669837038f5a829c070f29d80d6e95f56d71bcc41d162ff7826b3446f4bde7fa6b863bba8350603770416854a8197eee0a280a022131534ed9f8a0455edd0187fb0e74d8a5e58a061c2a22a0a32049bc6ee"
+}
