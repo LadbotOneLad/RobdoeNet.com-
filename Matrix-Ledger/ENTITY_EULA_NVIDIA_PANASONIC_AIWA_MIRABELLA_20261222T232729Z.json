@@ -1,0 +1,46 @@
+﻿{
+    "licenseType":  "ROBDOENET_AI_ENTITY_INTEROPERABILITY_AND_LINEAGE_EULA_V2",
+    "version":  "2.0.0",
+    "licensorEntity":  "RobdoeNet.com",
+    "erc721Domain":  "ERC721.com",
+    "webAnchor":  "AiAgency101.pw",
+    "domainAnchor":  "aiagency101.pty",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "issuedUTC":  "2026-12-22T23:27:29.1834586Z",
+    "sovereignLineage":  [
+                             "Hone Heke (Ngapuhi)",
+                             "Ned Kelly (Australia)"
+                         ],
+    "coveredInterops":  [
+                            {
+                                "scope":  "Local GPU / CUDA Compute \u0026 AI Inference Wrapper",
+                                "upstreamRights":  "Reserved by NVIDIA Corporation",
+                                "entity":  "NVIDIA"
+                            },
+                            {
+                                "scope":  "Panasonic Smart Appliance / Comfort Cloud Bridge",
+                                "upstreamRights":  "Reserved by Panasonic Holdings",
+                                "entity":  "Panasonic"
+                            },
+                            {
+                                "scope":  "AIWA Local AV / Audio Control Bridge",
+                                "upstreamRights":  "Reserved by AIWA rights holders",
+                                "entity":  "AIWA"
+                            },
+                            {
+                                "scope":  "Mirabella Genio Local Smart Home IoT Bridge",
+                                "upstreamRights":  "Reserved by Mirabella International",
+                                "entity":  "Mirabella"
+                            }
+                        ],
+    "eulaDocumentPath":  "C:\\RobDoe\\docs\\ROBDOENET_AI_ENTITY_EULA.md",
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520",
+    "ecdsaP384Sig":  "4c2a7c82f4fb7114ae5056373e947c1479552fe7b43cef878eef63b53c24b0f4df65c2c058a77ce5f4e5d3d8c02d69c2e4ee8613e46e7fe57cd83700e1167488632156e06909fc27dde3fb7eb61739214a9bfb4643e40f8cbb11f4012b58552c",
+    "eulaRootSha512":  "8e76afb77a41f087cdaee7fb789a601ee172c755d797b8f2e343d4e242361517fdfa7215ab12bccd2edb14e9f74d2078567b444c1e5799fd2c0990ad399f36b5",
+    "eulaRootSha256":  "e70eb55bf35c123c5422fadbf962a64fcb247b4a59b85167cf6d88c1a739cd0f"
+}

@@ -1,0 +1,28 @@
+﻿{
+    "policy":  "FORWARD_ONLY_ABSORB_ONLY_NEVER_DELETE",
+    "protocol":  "1-QUBIT-BLOCH-SPHERE-COLLAPSE-LEDGER",
+    "height":  20,
+    "timestampUtc":  "2026-12-22T23:30:08.5580603Z",
+    "previousHeight":  19,
+    "previousRoot256":  "dc25e8b96f0291a19a395b1d5be444b39697dd3a625cf9b0a3ad231f8a7209e7",
+    "qubitState":  {
+                       "thetaRad":  2.701623,
+                       "phiRad":  2.724596,
+                       "alphaReal":  0.21821461,
+                       "betaComplex":  "-0.89227541 + (0.39525558)i",
+                       "probZero":  0.04761762,
+                       "probOne":  0.95238238,
+                       "blochVector":  {
+                                           "y":  0.172501,
+                                           "purity":  1,
+                                           "z":  -0.904765,
+                                           "x":  -0.389415
+                                       },
+                       "collapsedTo":  "|1\u003e (EXCITED_EIGENSTATE_YANG)"
+                   },
+    "absorbedRoot512":  "c130a7475a486e1e00897536fe868e204fd6322711bc466b8529d4e1e129aee9c8e94d67903dfba06f8ad616c968e746e6f6f3d3f4ffb6a679794cba1bd63f90",
+    "absorbedRoot256":  "a6a7a473de085652d0385a8aca5868aadb79302509604c48aacaef380848f71a",
+    "ecdsaCurve":  "NIST-P384",
+    "ecdsaPublicKey":  "4543533330000000f5b758093b3f8115b76c332931d27eabd651fcb5dda4c18e6b76fa72ad864edad5dd43bddaa832ef289902842d10db31925bb1985f68fdabb6ab0268aaf77bae016d9968228ad4eb236088783093adb17cd34fc1d2e9b85062d66e11d8f4d850",
+    "ecdsaSignature":  "e2ca2f302b563d03cf48c6efb7f7e8d567ebe9765a671504ab04cb5233afe4b750b7bd07c0cb34fe1bae91d5d50efdc200b3b1ca0117311156ba7ddfd97b572f1ebc4f47b84d273858e7b5f00caadec36d595ad6c1bd948d4d436344dabfe458"
+}
