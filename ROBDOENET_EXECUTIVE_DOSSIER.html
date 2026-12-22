@@ -1,84 +1,42 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>RobdoeNet.com — Sovereign Cryptographic &amp; Astrometric Architecture Dossier</title>
-<style>
-  @page { size: A4; margin: 20mm; }
-  body { font-family: 'Georgia', 'Times New Roman', serif; background: #f8f9fa; color: #1a202c; margin: 0; padding: 32px; line-height: 1.65; }
-  .sheet { max-width: 860px; margin: 0 auto; background: #ffffff; padding: 48px 56px; border: 1px solid #cbd5e0; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
-  .crest { text-align: center; border-bottom: 2px solid #1e3a8a; padding-bottom: 20px; margin-bottom: 28px; }
-  .crest .sub { font-family: 'Segoe UI', sans-serif; font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; color: #1e3a8a; font-weight: 700; }
-  .crest h1 { font-size: 26px; margin: 8px 0 6px 0; color: #0f172a; font-weight: normal; }
-  .crest .meta { font-size: 13px; color: #475569; font-style: italic; }
-  h2 { font-family: 'Segoe UI', sans-serif; font-size: 14px; text-transform: uppercase; letter-spacing: 1.5px; color: #1e3a8a; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; margin-top: 28px; }
-  p { font-size: 14.5px; color: #1e293b; text-align: justify; }
-  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 13px; }
-  th, td { border: 1px solid #cbd5e0; padding: 10px 12px; text-align: left; }
-  th { background: #f1f5f9; font-family: 'Segoe UI', sans-serif; font-weight: 600; color: #0f172a; width: 32%; }
-  code { font-family: 'Consolas', monospace; font-size: 12px; background: #f1f5f9; padding: 2px 5px; border-radius: 3px; word-break: break-all; }
-  pre { font-family: 'Consolas', monospace; font-size: 11px; background: #0f172a; color: #e2e8f0; padding: 14px; border-radius: 4px; overflow-x: auto; line-height: 1.4; }
-  .seal-box { background: #f8fafc; border-left: 4px solid #1e3a8a; padding: 14px 18px; margin-top: 24px; font-size: 13px; }
-  .footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid #cbd5e0; font-size: 12px; color: #64748b; display: flex; justify-content: space-between; }
-  @media print { body { background: #fff; padding: 0; } .sheet { box-shadow: none; border: none; padding: 0; } .no-print { display: none; } }
-</style>
-</head>
-<body>
-<div class="sheet">
-  <div class="no-print" style="text-align:right;margin-bottom:12px;">
-    <button onclick="window.print()" style="background:#1e3a8a;color:#fff;border:none;padding:8px 16px;cursor:pointer;font-family:sans-serif;font-size:12px;border-radius:3px;">Print / Save as Formal PDF</button>
-  </div>
-  <div class="crest">
-    <div class="sub">Technical Dossier &amp; Forward-Only Cryptographic Attestation</div>
-    <h1>RobdoeNet.com Sovereign Telemetry &amp; Witness Architecture</h1>
-    <div class="meta">Prepared by robdoe &bull; Hornsby, New South Wales, Australia (33.70°S, 151.10°E) &bull; Wednesday, 23 December 2026 — 08:46 AEDT</div>
-  </div>
-
-  <h2>I. Executive Overview</h2>
-  <p>
-    <strong>RobdoeNet.com</strong> (anchored via <code>aiagency101.xyo</code>) is a self-sufficient, forward-only cryptographic witnessing and deterministic telemetry engine. Operating under a strict <em>Forward-Only, Absorb-Only, Never-Delete</em> invariant, the system anchors physical observations—geostationary meteorological satellites (Himawari-9, GOES-18, GOES-16), Australian Bureau of Meteorology (BOM) Terrey Hills radar, and bipolar celestial coordinates (Acrux &amp; Polaris)—into an append-only Merkle ledger signed with NIST P-384 ECDSA and OpenSSH keys.
-  </p>
-
-  <h2>II. Forward-Only Absorption Ledger Record</h2>
-  <table>
-    <tr><th>Ledger Invariant Policy</th><td><code>FORWARD_ONLY | ABSORB_ONLY | NEVER_DELETE</code></td></tr>
-    <tr><th>Attestation Timestamp</th><td><code>2026-12-22 21:46:30 UTC</code></td></tr>
-    <tr><th>Observer Coordinates</th><td>Hornsby, New South Wales, Australia (33.70°S, 151.10°E)</td></tr>
-    <tr><th>Current Chain Height</th><td><code>Block #7</code></td></tr>
-    <tr><th>Previous PoW Root (SHA-256)</th><td><code>0000cfef77eed9c4ed80656ef907857ea104f38b2a6ec95f0f8c4115cb9f16b8</code></td></tr>
-    <tr><th>Absorbed Ledger Files</th><td><code>106 Immutable JSON Artifacts</code></td></tr>
-    <tr><th>Inventory Merkle Root</th><td><code>7b940cb8c5e241e331c83b60e54458b6dca14d95b033a7d5334623956dd362b6</code></td></tr>
-    <tr><th>Current Absorbed Root</th><td><code>21f8909dfe1abde4dfd5acdf158a50fa347fd85dc75eadf5f6afebec86165971</code></td></tr>
-    <tr><th>Detached Signature Inventory</th><td>107 Sealed JSON Proofs &bull; 107 OpenSSH Detached Signatures</td></tr>
-  </table>
-
-  <h2>III. Verified Merkle-AST Structure</h2>
-  <pre>[L0:b07d597d9a87] ABSORB_BLOCK_5_20261222T212601Z.json ( {"policy":"FORWARD_ONLY_ABSORB_ONLY_NEVER_DELETE","height":5,"timesta... )
-  [L1:23093f93ad7b] policy ( FORWARD_ONLY_ABSORB_ONLY_NEVER_DELETE )
-  [L1:9f9fbb325e1d] height ( 5 )
-  [L1:9384f35966a9] timestampUtc ( 2026-12-22T21:26:01.4030487Z )
-  [L1:f76084bf0f5b] licensorEntity ( RobdoeNet.com )
-  [L1:8784390eef43] xyoLedgerAnchor ( aiagency101.xyo )
-  [L1:cbbf18fc3a78] engineeredBy ( robdoe )
-  [L1:e7bb5e38793b] previousHeight ( 4 )
-  [L1:09d56d911dc8] previousRoot256 ( 0000af66e62c06b1f95c03fc4f46462cef4e896dee7483bc0c8b43a95f0276db )
-  [L1:c16b117fb040] previousRoot512 ( ba8c067ae044eaffc92f8ca3a922877936a9aeeb98271a1634525c5ad922adfd39964... )
-  [L1:fd21462f6789] absorbedFileCount ( 104 )
-  [L1:71033f6454cf] inventoryMerkleRoot ( f14d7f6633c3cf341100f832f8af9b3597109197e825dd131e30f81bbc773d74 )
-  [L1:2afb0f346f0b] absorbedRoot512 ( 7f6af68e98889762a926346717eebe0f17c034c85c605fc72db8010cfe05bca71910d... )
-  [L1:c54b2560111f] absorbedRoot256 ( d489914418a04ef597de118b8683a375d2476b62cb5d5cb643817c64e26dd034 )
-  [L1:cc2c1acfcb60] ecdsaCurve ( NIST-P384 )
-  [L1:4879a0332beb] ecdsaPublicKey ( 454353333000000032f08081427a01c9af6cb993a5e6ddde54180778dd8573053d142... )
-  [L1:6491009b689a] ecdsaSignature ( 028fd8e9d70ef57bdd4ef761d30f2f0d21626dd5a2881ae8aa65766b580dea92cd691... )</pre>
-
-  <div class="seal-box">
-    <strong>Cryptographic Verification Statement:</strong> Every record referenced in this dossier is independently verifiable via SHA-256/SHA-512 hash-chaining, ECDSA NIST P-384 public-key verification, and detached OpenSSH signatures committed via fast-forward-only history to the public Git audit trail (<code>LadbotOneLad/RobdoeNet.com-</code>, <code>bitcoin-erc721</code>, and <code>ERC721-</code>).
-  </div>
-
-  <div class="footer">
-    <span>Licensor &amp; Engineer: robdoe (RobdoeNet.com)</span>
-    <span>Anchor: aiagency101.xyo</span>
-  </div>
-</div>
-</body>
-</html>
+﻿<!DOCTYPE html><html lang='en'><head><meta charset='UTF-8'><title>RobdoeNet.com — Technical Dossier &amp; Forward-Only Cryptographic Attestation</title>
+<style>body{font-family:'Segoe UI',Arial,sans-serif;color:#0f172a;background:#f8fafc;margin:0;padding:24px}.sheet{max-width:960px;margin:auto;background:#fff;border:1px solid #cbd5e1;padding:36px 42px;box-shadow:0 4px 20px rgba(0,0,0,.06)}.print-btn{background:#0f172a;color:#fff;border:none;padding:8px 16px;border-radius:4px;cursor:pointer;font-size:13px;float:right}h1{font-size:22px;margin:0 0 4px;color:#0f172a}.sub{font-size:14px;color:#334155;font-weight:600;margin-bottom:4px}.meta{font-size:12px;color:#64748b;border-bottom:2px solid #0f172a;padding-bottom:12px;margin-bottom:20px}h2{font-size:15px;text-transform:uppercase;letter-spacing:.5px;color:#0f172a;border-bottom:1px solid #cbd5e1;padding-bottom:4px;margin-top:24px}p{font-size:13.5px;line-height:1.6;color:#1e293b}table{width:100%;border-collapse:collapse;margin-top:10px;font-size:12.5px}td{border:1px solid #cbd5e1;padding:8px 10px;word-break:break-all}td:first-child{font-weight:600;width:30%;background:#f1f5f9}pre{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:6px;font-family:Consolas,monospace;font-size:11.5px;line-height:1.45;overflow-x:auto}.foot{margin-top:20px;font-size:12px;color:#334155;border-top:1px solid #cbd5e1;padding-top:12px}@media print{body{background:#fff;padding:0}.sheet{border:none;box-shadow:none;padding:0}.print-btn{display:none}}</style></head>
+<body><div class='sheet'><button class='print-btn' onclick='window.print()'>Print / Save as Formal PDF</button>
+<h1>Technical Dossier &amp; Forward-Only Cryptographic Attestation</h1>
+<div class='sub'>RobdoeNet.com Sovereign Telemetry &amp; Witness Architecture</div>
+<div class='meta'>Prepared by robdoe &bull; Beverly Hills, New South Wales, Australia (33.949°S, 151.081°E) &bull; Wednesday, 23 December 2026 — 09:45 AEDT</div>
+<h2>I. Executive Overview</h2>
+<p>RobdoeNet.com (anchored via aiagency101.xyo, aiagency101.pty, and AiAgency101.pw) is a self-sufficient, forward-only cryptographic witnessing and deterministic telemetry engine. Operating under a strict Forward-Only, Absorb-Only, Never-Delete invariant, the system anchors physical observations—geostationary meteorological satellites (Himawari-9, GOES-18, GOES-16, Meteosat), Australian Bureau of Meteorology (BOM) telemetry, and EcoGeo Markov state walks—into an append-only Merkle DAG + Order-4 B-Tree ledger signed with NIST P-384 ECDSA and Ed25519 OpenSSH keys.</p>
+<h2>II. Forward-Only Absorption Ledger Record</h2>
+<table>
+<tr><td>Ledger Invariant Policy</td><td>FORWARD_ONLY | ABSORB_ONLY | NEVER_DELETE</td></tr>
+<tr><td>Attestation Timestamp</td><td>2026-12-22 22:45:58 UTC</td></tr>
+<tr><td>Observer Coordinates</td><td>Beverly Hills, New South Wales, Australia (33.949°S, 151.081°E)</td></tr>
+<tr><td>Current Chain Height</td><td>Block #12</td></tr>
+<tr><td>Previous Root (SHA-256)</td><td>00004ce24470c0380449acd4d8c383b64e642c29936a48fcf2d06e600b823604</td></tr>
+<tr><td>Absorbed Ledger Files</td><td>123 Immutable JSON Artifacts</td></tr>
+<tr><td>Inventory Merkle Root</td><td>cf1a8850266153f39712e9a694914d9c46db4fe5d8e8a71ba4a37c3a71b3bc22</td></tr>
+<tr><td>Current Absorbed Root</td><td>1ca891d97e78a7e101fd17bd7b8a73b6527b63d7c38e06bc4055bdb9ca7f8771</td></tr>
+<tr><td>Detached Signature Inventory</td><td>123 Sealed JSON Proofs &bull; 123 OpenSSH Detached Signatures</td></tr>
+</table>
+<h2>III. Verified Merkle-AST Structure</h2>
+<pre>[L0:ae6ba0fd1d30] PHICS_STROBE_1935_SEAL_20261222T224257Z.json ( {
+    "protocol":  "PHICS-STROBE-1935",
+    "primaryHost":  "Robdo... )
+  [L1:037b45a0be22] protocol ( PHICS-STROBE-1935 )
+  [L1:cb35d42b7677] primaryHost ( RobdoeNet.com )
+  [L1:3a7b19db772b] erc721Domain ( ERC721.com )
+  [L1:408da2330d39] domainAnchor ( aiagency101.pty )
+  [L1:8dfeb4724326] xyoResolution ( aiagency101.xyo )
+  [L1:32c30c569204] witnessDomains ( ["robdoe.com","robdertdoe.pw"] )
+  [L1:1951fcfd78f7] engineeredBy ( robdoe )
+  [L1:3c5a0df24357] timestampUTC ( 2026-12-22T22:42:57.0538372Z )
+  [L1:7974095045ac] mathInvariants ( 4x13=52 | 0.052x10=0.520 )
+  [L1:ccf8b11fd28d] ecdsaP384Pub ( 45435333300000002f347e563446d5a5 )
+  [L1:4f49a40dec9a] ecdsaP384Sig ( 890a2445be6ebe2cad42237380051ed822743aef2bd4f7612fa19ea528654d8b... )
+  [L1:a332fea72751] ecdsaP384Valid ( True )
+  [L1:1d9b88c13802] finalRoot512 ( bc5de482b01bf911637d0e911c7a7acee5f8092745e2d3abc508141768514aa1... )
+  [L1:f46e4f9bf344] finalRoot256 ( 880fdb6fa2e14a29878e4d141055c2aa98ba4f39683c9b411049b2a4286177b7 )
+  [L1:95f300b6cf7f] phaseWheel ( ["                            |                            ","  ... )
+  [L1:db81134458b5] pulses ( [{"Pulse":1,"TimeSec":0.0625,"PositionX":-0.15566684,"VelocityV"... )</pre>
+<div class='foot'><strong>Cryptographic Verification Statement:</strong> Every record referenced in this dossier is independently verifiable via SHA-256/SHA-512 hash-chaining, ECDSA NIST P-384 public-key verification, and detached OpenSSH signatures committed via fast-forward-only history to the public Git audit trail (LadbotOneLad/RobdoeNet.com-, bitcoin-erc721, and ERC721-).<br><br><strong>Licensor &amp; Engineer:</strong> robdoe (RobdoeNet.com) | <strong>Anchor:</strong> aiagency101.xyo | <strong>Witnesses:</strong> robdoe.com + robdertdoe.pw</div>
+</div></body></html>
