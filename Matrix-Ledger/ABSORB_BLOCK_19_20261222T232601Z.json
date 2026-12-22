@@ -1,0 +1,18 @@
+﻿{
+    "policy":  "FORWARD_ONLY_ABSORB_ONLY_NEVER_DELETE",
+    "height":  19,
+    "timestampUtc":  "2026-12-22T23:26:01.0730972Z",
+    "licensorEntity":  "RobdoeNet.com",
+    "xyoLedgerAnchor":  "aiagency101.xyo",
+    "engineeredBy":  "robdoe",
+    "previousHeight":  18,
+    "previousRoot256":  "000085fdd2c54a496ace35e318132a4edfef2b270c7618216b26341b389298ca",
+    "previousRoot512":  "325a20c6df9335cfc9c35cf6bf491b810f4da85c33f6fb331c59be3dd356d344b81968d778a1e1b03eb093d037ab3802cb4a2c49cdd70235097a6e91c3cf0daa",
+    "absorbedFileCount":  133,
+    "inventoryMerkleRoot":  "aa8208c202c460ee25cb1fcfe0a0221c096a1f5f5a2a22a3589d000b7050864c",
+    "absorbedRoot512":  "4c88a22bc2214b9f23d7e021460b9b131cccf5ea356d6ce36fb913a303af7d3b44739b38333ca855e60f4bd3ee3826b5676c4f945fa3d1a96ca7ff5ec77cb113",
+    "absorbedRoot256":  "dc25e8b96f0291a19a395b1d5be444b39697dd3a625cf9b0a3ad231f8a7209e7",
+    "ecdsaCurve":  "NIST-P384",
+    "ecdsaPublicKey":  "4543533330000000b7006ba4cc7bd0c1393a330916149b552d82c3a32342b448a22f8fbd06d748552925d14329cf9d2a123cf72c10af2e03673f8a25b8d91464e93f4bd0af8e65771bac0231d52ed3e391df3c631fd215824ee4f161e6f816f622cbdafacc5a32aa",
+    "ecdsaSignature":  "d20f7c7d8c82d6deb7ab4562df7fc1cf760beeaf194dfdec57affa7ef43fff82768b7e666ca2c3ce4e6616f90c0d7b8e7cc6ba8eb02172905cf8e45d001bf4c531c3c9c9a5f3c7a1c69ba1f0de17bf125ce207a49616cdfaca270b0c6aaa655c"
+}
