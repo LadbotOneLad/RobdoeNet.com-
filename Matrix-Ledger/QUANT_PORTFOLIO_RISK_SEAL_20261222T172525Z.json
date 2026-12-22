@@ -1,0 +1,65 @@
+﻿{
+    "oracleType":  "ROBDOENET_QUANTITATIVE_PORTFOLIO_RISK_ORACLE",
+    "primaryHost":  "RobdoeNet.com",
+    "erc721Domain":  "ERC721.com",
+    "domainAnchor":  "aiagency101.pty",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "attestedUTC":  "2026-12-22T17:25:25.6724627Z",
+    "portfolioSummary":  {
+                             "combinedCostBasisUSD":  24234316930.36,
+                             "dailyVaR99_USD":  1347937994.37,
+                             "effectivePositionsHHI":  2.526,
+                             "combinedValueUSD":  15266372991.68,
+                             "weighted7dReturnPct":  5.618,
+                             "dailyVaR95_USD":  953062011.32,
+                             "netUnrealizedPnlUSD":  -8967943938.68,
+                             "effectivePositionsEntropy":  2.746,
+                             "annualizedVolatilityPct":  72.51
+                         },
+    "assetAttribution":  [
+                             {
+                                 "symbol":  "ETH",
+                                 "priceUSD":  1473.07,
+                                 "amount":  5554910,
+                                 "valueUSD":  8182771273.7,
+                                 "weightPct":  53.6,
+                                 "unrealizedPnlUSD":  -5353600061.6,
+                                 "contrib7dPct":  3.444,
+                                 "equalWeightDelta":  -3093980276.47,
+                                 "riskParityWeight":  38.93,
+                                 "riskParityDelta":  -2238844877.68
+                             },
+                             {
+                                 "symbol":  "HYPE",
+                                 "priceUSD":  64.65,
+                                 "amount":  60097420,
+                                 "valueUSD":  3885298203,
+                                 "weightPct":  25.45,
+                                 "unrealizedPnlUSD":  -924899293.8,
+                                 "contrib7dPct":  1.308,
+                                 "equalWeightDelta":  1203492794.23,
+                                 "riskParityWeight":  28.78,
+                                 "riskParityDelta":  508038698.4
+                             },
+                             {
+                                 "symbol":  "SOL",
+                                 "priceUSD":  57.51,
+                                 "amount":  55612998,
+                                 "valueUSD":  3198303514.98,
+                                 "weightPct":  20.95,
+                                 "unrealizedPnlUSD":  -2689444583.28,
+                                 "contrib7dPct":  0.866,
+                                 "equalWeightDelta":  1890487482.25,
+                                 "riskParityWeight":  32.29,
+                                 "riskParityDelta":  1730806179.28
+                             }
+                         ],
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520",
+    "rootSha512":  "c3652b7e0835e2ce0ba0be91d25a96491f10fdb0d2e40497b1d0fa7a8ceceea0c0e2f0187eddf87f870f4927242eafbdfe7abe8ad1d6161dd27217a0f3419e6a",
+    "rootSha256":  "9ceeb1ec8129b7e44d0940063b33e5d412240c23f5142cd633d98593ae6b33d6"
+}

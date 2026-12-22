@@ -1,0 +1,46 @@
+﻿{
+    "ledgerType":  "ROBDOENET_SIGNED_MARKOV_CHAIN_LEDGER",
+    "primaryHost":  "RobdoeNet.com",
+    "domainAnchor":  "aiagency101.pty",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-22T14:15:44.2895807Z",
+    "transitionsEvaluated":  247,
+    "transitionMatrixP":  {
+                              "FIRE":  {
+                                           "FIRE":  0.924883,
+                                           "EARTH":  0.065728,
+                                           "WIND":  0.004695,
+                                           "WATER":  0.004695
+                                       },
+                              "EARTH":  {
+                                            "FIRE":  0.058824,
+                                            "EARTH":  0.058824,
+                                            "WIND":  0.823529,
+                                            "WATER":  0.058824
+                                        },
+                              "WIND":  {
+                                           "FIRE":  0.058824,
+                                           "EARTH":  0.058824,
+                                           "WIND":  0.058824,
+                                           "WATER":  0.823529
+                                       },
+                              "WATER":  {
+                                            "FIRE":  0.8125,
+                                            "EARTH":  0.0625,
+                                            "WIND":  0.0625,
+                                            "WATER":  0.0625
+                                        }
+                          },
+    "stationaryDistribution":  {
+                                   "FIRE":  0.805406,
+                                   "EARTH":  0.064623,
+                                   "WIND":  0.064885,
+                                   "WATER":  0.065085
+                               },
+    "markovChainRootSHA256":  "8483f8f6e51b2dcb8c65a74f54a321d0cbc85fe8a62b61979bc2f8970d5a8b9d",
+    "transitionsLedgerFile":  "C:\\bitcoin-erc721\\Matrix-Ledger\\MARKOV_CHAIN_TRANSITIONS_20261222T141544Z.jsonl"
+}

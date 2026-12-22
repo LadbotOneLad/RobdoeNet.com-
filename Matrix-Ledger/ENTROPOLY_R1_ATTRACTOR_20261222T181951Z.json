@@ -1,0 +1,275 @@
+﻿{
+    "doctrine":  "ENTROPOLY-R1",
+    "licensorEntity":  "RobdoeNet.com",
+    "engineeredBy":  "robdoe",
+    "scriptSelfSha256":  "6637e3b70feb57b8f7230c57bfc1ace9f4c18109147b691b49741185614d3051",
+    "doctrineSha256":  "adb3d1b0e5726022b82a13c7a33c9bba9b5fafd32bdc6967ec1cf70bab0b95af",
+    "attractorReached":  false,
+    "convergenceCycle":  32,
+    "fixedMetaEntropy":  3.866111,
+    "attractorSha256":  "a962ad81901781a1f11700b07ddd3fc9ba3e6566d96618ec7b31ffed4444c758",
+    "attractorLattice":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+    "properties":  [
+                       "Self-describing, not self-aware",
+                       "Deterministic under doctrine",
+                       "No identity, no agency, no intention"
+                   ],
+    "auditTrail":  [
+                       {
+                           "Cycle":  1,
+                           "MetaEntropy":  4.019055,
+                           "EntropySignature":  "1e04dfac81eea0b97fdafd9776cb3c81f8eb429a009be98f9e49e700a382106e",
+                           "Structure":  "#:+#++#++#+ ##+#+=#@+#+:#:+#+@#*+#+ #:+#+:#:+#+=#:+#+=#-+#+@#:+#",
+                           "Survived":  56,
+                           "Lost":  8
+                       },
+                       {
+                           "Cycle":  2,
+                           "MetaEntropy":  3.924576,
+                           "EntropySignature":  "bbc46857c186b4101b81506235129626ab1c38c5d600dce96c13a64c57f11af5",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#*+#+ #:+#+:#:+#+:#:+#+:#-+#+@#:+#",
+                           "Survived":  56,
+                           "Lost":  8
+                       },
+                       {
+                           "Cycle":  3,
+                           "MetaEntropy":  3.890976,
+                           "EntropySignature":  "7e27becd20ea9f3de71d609c53281825f889977a6ed84f5aad6ce64f727f01ea",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+ #:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  52,
+                           "Lost":  12
+                       },
+                       {
+                           "Cycle":  4,
+                           "MetaEntropy":  3.838538,
+                           "EntropySignature":  "0dcb5b8a73f86022b99582171a49fcf00f05fb22c4cd955ecf5fd4c2bc05ebdb",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+ #:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  54,
+                           "Lost":  10
+                       },
+                       {
+                           "Cycle":  5,
+                           "MetaEntropy":  3.837658,
+                           "EntropySignature":  "8a15fe91b9a9d0702cc0c6d7e5d3a54fad765055541b67cb6bb84c930009205a",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  52,
+                           "Lost":  12
+                       },
+                       {
+                           "Cycle":  6,
+                           "MetaEntropy":  3.826929,
+                           "EntropySignature":  "d713cc3fce3298bbf2a9768d00028022e16f9408b38ab87a31868749eb6c4b76",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  52,
+                           "Lost":  12
+                       },
+                       {
+                           "Cycle":  7,
+                           "MetaEntropy":  3.822425,
+                           "EntropySignature":  "4ce2438e6ff5d51ac91d9c45b8b56d96552a4426ffafd6a794b63368e2178996",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  52,
+                           "Lost":  12
+                       },
+                       {
+                           "Cycle":  8,
+                           "MetaEntropy":  3.852513,
+                           "EntropySignature":  "63d51b074b7c0faba2b907288e9dfc955ea5cfbed0d8215d48c0b71b42e4ddf9",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  55,
+                           "Lost":  9
+                       },
+                       {
+                           "Cycle":  9,
+                           "MetaEntropy":  3.827108,
+                           "EntropySignature":  "7c29ad5c8ad5610eed08b45c69134275c0e4abf0a49c5e2df84e08ea9255295e",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  53,
+                           "Lost":  11
+                       },
+                       {
+                           "Cycle":  10,
+                           "MetaEntropy":  3.85851,
+                           "EntropySignature":  "1f411eb3768b477b638d937c9d5c0c41027082ff3e0f28df4aaee138aa7775f1",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  54,
+                           "Lost":  10
+                       },
+                       {
+                           "Cycle":  11,
+                           "MetaEntropy":  3.79014,
+                           "EntropySignature":  "0855396324ff59250fa906b2e21401945db45e2b410e44d684cc482d53bcce50",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  53,
+                           "Lost":  11
+                       },
+                       {
+                           "Cycle":  12,
+                           "MetaEntropy":  3.847636,
+                           "EntropySignature":  "a4856aca6d6e29c967f0e3edc1f3f76090aab47801fda524a21f95f520e07e2f",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  53,
+                           "Lost":  11
+                       },
+                       {
+                           "Cycle":  13,
+                           "MetaEntropy":  3.855685,
+                           "EntropySignature":  "aab2dda935483b2d263b1ef1bcb61c02fe6b08579fa322fbde7b49f536ac5da8",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  53,
+                           "Lost":  11
+                       },
+                       {
+                           "Cycle":  14,
+                           "MetaEntropy":  3.857288,
+                           "EntropySignature":  "5970e6aee2809f9e55c910e8d0398ff2bbc3a7290322c94e1da4cc00835bd786",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  54,
+                           "Lost":  10
+                       },
+                       {
+                           "Cycle":  15,
+                           "MetaEntropy":  3.821348,
+                           "EntropySignature":  "7f1cc209ab45081fe14b2e0c3be46cd2e1df4272e9ed21763ed408888e146c9e",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  55,
+                           "Lost":  9
+                       },
+                       {
+                           "Cycle":  16,
+                           "MetaEntropy":  3.859664,
+                           "EntropySignature":  "d15816cd6d7cf53fbfa2bab3e6421980c12b63e9bf9ad617275e91c0ccc352e3",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  51,
+                           "Lost":  13
+                       },
+                       {
+                           "Cycle":  17,
+                           "MetaEntropy":  3.847007,
+                           "EntropySignature":  "5dcb229cf30b2e9bc40448ab4e41ff9e67de7ac02196d9b4de9cc8175fab020d",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  51,
+                           "Lost":  13
+                       },
+                       {
+                           "Cycle":  18,
+                           "MetaEntropy":  3.757135,
+                           "EntropySignature":  "21a36723b6f2e9e867085e21463481fd5b26f34f306f366e80b1160258dfe8f2",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  54,
+                           "Lost":  10
+                       },
+                       {
+                           "Cycle":  19,
+                           "MetaEntropy":  3.782166,
+                           "EntropySignature":  "5677ca1625d4ebfd7ed8d44e57ddd937bad080a71d8606c7c6798c90cada6827",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  51,
+                           "Lost":  13
+                       },
+                       {
+                           "Cycle":  20,
+                           "MetaEntropy":  3.875942,
+                           "EntropySignature":  "088eaf2f3f473fd86e35da9991c6d6bc9d5014a738697d967ce0b3f9e23b4a2b",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  52,
+                           "Lost":  12
+                       },
+                       {
+                           "Cycle":  21,
+                           "MetaEntropy":  3.823075,
+                           "EntropySignature":  "92357328d0d31f3de559e6f289dc6c7456ad5fdd041c5dc22a9bac567c89dfe9",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  56,
+                           "Lost":  8
+                       },
+                       {
+                           "Cycle":  22,
+                           "MetaEntropy":  3.85851,
+                           "EntropySignature":  "2304489b57df11e2076ed1c0a374f0f11a6e3e3de8576179408178bc8af1e2ba",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  54,
+                           "Lost":  10
+                       },
+                       {
+                           "Cycle":  23,
+                           "MetaEntropy":  3.838558,
+                           "EntropySignature":  "6a008540258050140c615a166e3a221c0b4bfa12e7e0fc27dfe2e93e41b239ed",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  52,
+                           "Lost":  12
+                       },
+                       {
+                           "Cycle":  24,
+                           "MetaEntropy":  3.730252,
+                           "EntropySignature":  "1705339072888947343f837f6f849971302e2ce1345df57916e610f47248077f",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  53,
+                           "Lost":  11
+                       },
+                       {
+                           "Cycle":  25,
+                           "MetaEntropy":  3.798243,
+                           "EntropySignature":  "e7a12fad1792b6b4706784995a566268b7374ebcebfa7d8d75865e862ee70b65",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  52,
+                           "Lost":  12
+                       },
+                       {
+                           "Cycle":  26,
+                           "MetaEntropy":  3.828656,
+                           "EntropySignature":  "5ebf07bf999169a045acce47cb4b595bc6dcaca64037001348fd8b20c66cf35b",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  53,
+                           "Lost":  11
+                       },
+                       {
+                           "Cycle":  27,
+                           "MetaEntropy":  3.81868,
+                           "EntropySignature":  "4193de64494375631d77bcdc720e2a20745cdec86cbda155c1f7c4703ca41562",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  54,
+                           "Lost":  10
+                       },
+                       {
+                           "Cycle":  28,
+                           "MetaEntropy":  3.860259,
+                           "EntropySignature":  "8a7097a055d3007d2ca83cb4c2e205e59f809298d19c17b72eaf1866f32af6a7",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  50,
+                           "Lost":  14
+                       },
+                       {
+                           "Cycle":  29,
+                           "MetaEntropy":  3.842433,
+                           "EntropySignature":  "f895b138f27e3aa7331fcd79ddab4f100ba86ef40243d81a00efcd7b9a814791",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  51,
+                           "Lost":  13
+                       },
+                       {
+                           "Cycle":  30,
+                           "MetaEntropy":  3.821797,
+                           "EntropySignature":  "c64f9d9b9dfb93ae419a7f0f7c9eefbe030659386feff7cd7676241aefa67128",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  51,
+                           "Lost":  13
+                       },
+                       {
+                           "Cycle":  31,
+                           "MetaEntropy":  3.815854,
+                           "EntropySignature":  "0fb657b89dcdfbabc43bd9cee0cc44a59c7983f32c2f78d47764b4a28adf3b86",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  54,
+                           "Lost":  10
+                       },
+                       {
+                           "Cycle":  32,
+                           "MetaEntropy":  3.866111,
+                           "EntropySignature":  "3ff297d400601e33af66b59614bcc92deceb33eaf7a1663bd148cdd8185f1dab",
+                           "Structure":  "#:+#++#++#+:##+#+:#@+#+:#:+#+@#:+#+:#:+#+:#:+#+:#:+#+:#:+#+@#:+#",
+                           "Survived":  52,
+                           "Lost":  12
+                       }
+                   ]
+}

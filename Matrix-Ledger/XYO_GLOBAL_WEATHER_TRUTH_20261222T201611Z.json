@@ -1,0 +1,191 @@
+﻿{
+    "protocol":  "XYO-GLOBAL-WEATHER-TRUTH-SUBFRAME-MESH",
+    "simulation":  false,
+    "licensorEntity":  "RobdoeNet.com",
+    "xyoResolution":  "aiagency101.xyo",
+    "domainAnchor":  "aiagency101.pty",
+    "engineeredBy":  "robdoe",
+    "timestampUtc":  "2026-12-22T20:16:11.1696548Z",
+    "region":  "AU_NSW_HORNSBY_33.7S_151.1E",
+    "atmosphericDoctrine":  "Global weather truth begins with the satellites: BOM, Himawari, GOES, Meteosat, each producing continuous atmospheric frames that represent the real state of the sky. These frames are not taken as monolithic images but are decomposed into sub-frames, each tile representing a precise spatial-temporal slice of Earth\u0027s atmosphere. Every sub-frame is hashed so its pixel state becomes a unique cryptographic fingerprint tied to its satellite source, timestamp, band, and region. This is the raw atmospheric truth layer.\nXYO does not replace this truth. It does not generate weather. It does not predict. It witnesses. Each sub-frame hash is submitted into the XYO bound-witness mesh, where distributed nodes timestamp, observe, and anchor the hash into a tamper-evident global ledger. The witness layer forms a chain of custody for every atmospheric tile: \"At time T, node N observed sub-frame H from satellite S over region R.\" This transforms each tile from a simple image into a verifiable state object with provenance, integrity, and temporal anchoring.\nAs more sub-frames from more satellites across more regions are witnessed, the XYO mesh becomes a planetary grid of cryptographically attested atmospheric states. Each tile is a point in a global lattice; each timestamped witness is a reinforcement of truth; each overlapping satellite source creates cross-verification. The grid grows in both space and time, forming a living, evolving, tamper-evident fabric of Earth\u0027s atmospheric history.\nWeather agencies, researchers, and modelers can now reference not just \"a satellite image\" but a specific witnessed sub-frame with guaranteed integrity. Forecast models can cite exact witnessed tiles as inputs, enabling reproducibility. Cross-agency collaboration becomes safer because no one needs to trust another\u0027s server—only the witness record. Synthetic or altered imagery becomes detectable because it cannot match the original witnessed hash. The global weather community gains a neutral, cryptographic verification layer that sits beneath all interpretation and above no one\u0027s authority.\nBOM provides the signal. The satellites provide the sky. The sub-frames provide the granularity. XYO provides the witness. The result is a global atmospheric grid where every tile is anchored, every moment is verifiable, and the weather community gains a shared foundation of integrity without changing how they collect data—only how they trust it.",
+    "doctrineSha512":  "24559695213041d32759c7d2c29e3c93ef8128c67758b2335adb20b887b429643b5c2bd365dbd41b9b6b7646e4e1bced1bdf350aa4be1ac2b90668145cd92006",
+    "doctrineSha256":  "4d2d14e10b1d15b6d2f117f2769d7b65f649e078547d0ea0d62725d4c014247d",
+    "liveConstellation":  {
+                              "bomSydney":  {
+                                                "station":  "Terrey Hills",
+                                                "tempC":  24.2,
+                                                "pressureHpa":  null,
+                                                "windKmh":  13,
+                                                "url":  "http://www.bom.gov.au/fwo/IDN60901/IDN60901.94759.json",
+                                                "obsUtc":  "20261222200000"
+                                            },
+                              "himawari9":  {
+                                                "url":  "https://noaa-himawari9.s3.amazonaws.com/AHI-L1b-FLDK/2026/12/22/0000/HS_H09_20261222_0000_B01_FLDK_R10_S1010.DAT.bz2",
+                                                "etag":  "628c11d50663f7de95726348ff3c4770",
+                                                "sampledBytes":  32768,
+                                                "band":  "AHI-L1b-FLDK",
+                                                "lastModified":  "2026-12-22T00:13:42.000Z"
+                                            },
+                              "goes18":  {
+                                             "url":  "https://noaa-goes18.s3.amazonaws.com/ABI-L1b-RadF/2026/356/00/OR_ABI-L1b-RadF-M6C02_G18_s20263560050203_e20263560059511_c20263560059545.nc",
+                                             "etag":  "f08c9a6bc800e72e1cf0141498351d5d",
+                                             "sampledBytes":  32768,
+                                             "band":  "ABI-L1b-RadF",
+                                             "lastModified":  "2026-12-22T01:00:43.000Z"
+                                         },
+                              "meteosat":  {
+                                               "url":  "https://noaa-goes18.s3.amazonaws.com/ABI-L1b-RadF/2026/356/00/OR_ABI-L1b-RadF-M6C02_G18_s20263560050203_e20263560059511_c20263560059545.nc",
+                                               "etag":  "f08c9a6bc800e72e1cf0141498351d5d",
+                                               "sampledBytes":  32768,
+                                               "band":  "ABI-L1b-RadF",
+                                               "lastModified":  "2026-12-22T01:00:43.000Z"
+                                           }
+                          },
+    "frameMerkleRoot":  "ce532f6231c51feba90e944bbb86f5926eaa202f8f88a4b3c45bd509b04793c8",
+    "boundWitnessHash":  "5693f2937d58ad2ebf3d4f9a8320977a138ae93beecb0ffd4e016018261d6993",
+    "ecdsaCurve":  "NIST-P384",
+    "ecdsaPublicKey":  "4543533330000000e42427822a7eace9ceaea0622ec5db3c1ffd5e7033f1ad8f3e424be0bddbbc5cffbf4e121d765ec76455142549d46b2e09c39236315ef5d99ea768c83a1f7a00233f497ecd67d53e3b16b69320e7d2e9ed7691d74cebae1df8417617e606caf0",
+    "ecdsaSignature":  "eecabccf0e257829500c617db82b36a69d1f40bb0e2a09fca241e3af73fa57d2d4b4c91904ddcfddb5c7e7203d21d6f3d216ccbd4a1dcb5517cd57eed9f715fd2458e462a65d6c7826444141177d92c142675c65dc889aea2c64bc41150ddd2e",
+    "hornsbyTileProof":  {
+                             "tileCoord":  "1,2",
+                             "tileHash":  "c63e99d5eb6d2d37691ef71517cb3c5a9816f1055153b96a2df1c06a102c92ca",
+                             "witnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame c63e99d5eb6d2d37691ef71517cb3c5a9816f1055153b96a2df1c06a102c92ca from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 1,2].",
+                             "verified":  true,
+                             "auditPath":  [
+                                               {
+                                                   "Level":  0,
+                                                   "Direction":  "RIGHT",
+                                                   "SiblingHash":  "05c5f4c16ad71e2d4d95274f9852b0f1ae8e789e3a90b9dad928c5112f34f0ae"
+                                               },
+                                               {
+                                                   "Level":  1,
+                                                   "Direction":  "LEFT",
+                                                   "SiblingHash":  "dc43828c790b88042654c50401b5cc669c366e6a58e08116495eb72531bc03c0"
+                                               },
+                                               {
+                                                   "Level":  2,
+                                                   "Direction":  "LEFT",
+                                                   "SiblingHash":  "5c6da5093da5a214790dddd0fdf699e3d06c8a4852e78f6c845cf714dd834459"
+                                               },
+                                               {
+                                                   "Level":  3,
+                                                   "Direction":  "RIGHT",
+                                                   "SiblingHash":  "512e93b22c51e260a244542d20fcd8f5186406061b62a511960f2b3d88171777"
+                                               }
+                                           ]
+                         },
+    "subFrameLeaves":  [
+                           {
+                               "Index":  0,
+                               "TileCoord":  "0,0",
+                               "PixelHash":  "86eebeba7c183fd536ac4f61634bc26900f4ccb24d14ad0f53f9d8f3c77180f2",
+                               "TileHash":  "ace9f86a6d5bacac65dceb9dddfafc1203d9f548a48eb18ff357adbbd1706d95",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame ace9f86a6d5bacac65dceb9dddfafc1203d9f548a48eb18ff357adbbd1706d95 from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 0,0]."
+                           },
+                           {
+                               "Index":  1,
+                               "TileCoord":  "0,1",
+                               "PixelHash":  "32c384bada525f76aa1d9496beec4f9dbd8df72d26efd92d7db93c3592ecb3f3",
+                               "TileHash":  "949611870c6e597343effd4eae27842bdcb2a7a8413ea28112dfe8642613ea9c",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame 949611870c6e597343effd4eae27842bdcb2a7a8413ea28112dfe8642613ea9c from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 0,1]."
+                           },
+                           {
+                               "Index":  2,
+                               "TileCoord":  "0,2",
+                               "PixelHash":  "b1db5416557a4b6cb5d25d75269ed74daaa84c51e012c783752c202d822ff27c",
+                               "TileHash":  "8c0b198a6639338593eb77119caabc36a030ea21d1b13eb91aecc07852b3cba2",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame 8c0b198a6639338593eb77119caabc36a030ea21d1b13eb91aecc07852b3cba2 from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 0,2]."
+                           },
+                           {
+                               "Index":  3,
+                               "TileCoord":  "0,3",
+                               "PixelHash":  "0faed1161ba4d7f50012d9a26f1c1111f22edfd3d694a3b885dcf0b911a9f822",
+                               "TileHash":  "7c6cd47af9ea2d7464a8946cddfc310dc4aea9ac67e9601126f25fbce8f5c684",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame 7c6cd47af9ea2d7464a8946cddfc310dc4aea9ac67e9601126f25fbce8f5c684 from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 0,3]."
+                           },
+                           {
+                               "Index":  4,
+                               "TileCoord":  "1,0",
+                               "PixelHash":  "2619f9fd45cdd0ee84d47142b5df00d2748deb3464c973d535cad2e593519d81",
+                               "TileHash":  "b8a0ee14eb15521c4e59d5730fc30be7b6fc9d0e8c14a6b7cf16d9c21e236580",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame b8a0ee14eb15521c4e59d5730fc30be7b6fc9d0e8c14a6b7cf16d9c21e236580 from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 1,0]."
+                           },
+                           {
+                               "Index":  5,
+                               "TileCoord":  "1,1",
+                               "PixelHash":  "cf11cfd564cae41a7d81e6a81da6bd7078e1e3bee03e4770acbbe0b37696e426",
+                               "TileHash":  "8b126c2b9946da5b6e56b571e4d422cfb8c331bf4f564189c56c28a721ec2596",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame 8b126c2b9946da5b6e56b571e4d422cfb8c331bf4f564189c56c28a721ec2596 from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 1,1]."
+                           },
+                           {
+                               "Index":  6,
+                               "TileCoord":  "1,2",
+                               "PixelHash":  "26195c70c98d0362214b66bcac947f62502f3051d51423ad960d72b73ad46150",
+                               "TileHash":  "c63e99d5eb6d2d37691ef71517cb3c5a9816f1055153b96a2df1c06a102c92ca",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame c63e99d5eb6d2d37691ef71517cb3c5a9816f1055153b96a2df1c06a102c92ca from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 1,2]."
+                           },
+                           {
+                               "Index":  7,
+                               "TileCoord":  "1,3",
+                               "PixelHash":  "094f0f92034bcd6066f7afe482825baab8d6d2c02321d1f686fa89b71da80726",
+                               "TileHash":  "05c5f4c16ad71e2d4d95274f9852b0f1ae8e789e3a90b9dad928c5112f34f0ae",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame 05c5f4c16ad71e2d4d95274f9852b0f1ae8e789e3a90b9dad928c5112f34f0ae from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 1,3]."
+                           },
+                           {
+                               "Index":  8,
+                               "TileCoord":  "2,0",
+                               "PixelHash":  "7edbe4ce8d7564bb2d9af01c9462611d91f7e5a94ca77e6cef1b5b35e9411f6a",
+                               "TileHash":  "7639ac07b49df65449cc2cea5b08eed1775296083f94525f32fcb8e1add0b9a5",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame 7639ac07b49df65449cc2cea5b08eed1775296083f94525f32fcb8e1add0b9a5 from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 2,0]."
+                           },
+                           {
+                               "Index":  9,
+                               "TileCoord":  "2,1",
+                               "PixelHash":  "12bc0e11b617115a6dbf7e039c5ae8e4495e06c325e98411fde2bc92a4abd087",
+                               "TileHash":  "d36ce58c4fdea8a2d8482def70d69dea564e5e61cf84782dc89a3fe9ebd4a9e2",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame d36ce58c4fdea8a2d8482def70d69dea564e5e61cf84782dc89a3fe9ebd4a9e2 from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 2,1]."
+                           },
+                           {
+                               "Index":  10,
+                               "TileCoord":  "2,2",
+                               "PixelHash":  "5a26a7a7a415c470e6212ab4757fe351cba752343e367f190377b86708c3fa72",
+                               "TileHash":  "8d5176a4a99ac188c01ee21102745436ddbf95dbc4e0f2067ab8afe30ac3b2c1",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame 8d5176a4a99ac188c01ee21102745436ddbf95dbc4e0f2067ab8afe30ac3b2c1 from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 2,2]."
+                           },
+                           {
+                               "Index":  11,
+                               "TileCoord":  "2,3",
+                               "PixelHash":  "2bf9a5178246bb3dd97f183b13a9518ba4be80546f8a0ef2612c03dfc8d825ad",
+                               "TileHash":  "cd59aaddfe52f3535d48a490b6db463b16884acad4ea8cc0f6bc880d9a3a817d",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame cd59aaddfe52f3535d48a490b6db463b16884acad4ea8cc0f6bc880d9a3a817d from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 2,3]."
+                           },
+                           {
+                               "Index":  12,
+                               "TileCoord":  "3,0",
+                               "PixelHash":  "0cfefb4111955f8a6be7dd4e8dd203bc9eb02d83b47347dc49861f861c6c61d6",
+                               "TileHash":  "b0e737c60f754df8351c49dfc8a4113f6f1950e23cb327a1fd7ebfe1199d95df",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame b0e737c60f754df8351c49dfc8a4113f6f1950e23cb327a1fd7ebfe1199d95df from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 3,0]."
+                           },
+                           {
+                               "Index":  13,
+                               "TileCoord":  "3,1",
+                               "PixelHash":  "2f5da3b6b09e00a490416c65421496e2d6fead28478e50a1aaf986a20771fad6",
+                               "TileHash":  "ebcf5cd66c85e7156e596a1bda8327f9d3a0b9945343405daeb92e13e620a010",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame ebcf5cd66c85e7156e596a1bda8327f9d3a0b9945343405daeb92e13e620a010 from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 3,1]."
+                           },
+                           {
+                               "Index":  14,
+                               "TileCoord":  "3,2",
+                               "PixelHash":  "bbec114c2939c154a64be5b98848e7854ecd48ee4ade81dd49424c98afbf1dc2",
+                               "TileHash":  "e62921f0b5200bb0ad8ab741f09641313a96cb1f8799acd07b602ebc0a3e6217",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame e62921f0b5200bb0ad8ab741f09641313a96cb1f8799acd07b602ebc0a3e6217 from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 3,2]."
+                           },
+                           {
+                               "Index":  15,
+                               "TileCoord":  "3,3",
+                               "PixelHash":  "94f865194ed3db31407136aace63c1269ad4bdeec5ceb7738787698c05d113ad",
+                               "TileHash":  "80ba24b0ee40335cb7b72b6d9bd1a76ba0d5a03c9e72e4a8ba0c9ec6cba5c480",
+                               "WitnessStatement":  "At time 2026-12-22T20:16:11.1696548Z, node RobdoeNet.com (aiagency101.xyo) observed sub-frame 80ba24b0ee40335cb7b72b6d9bd1a76ba0d5a03c9e72e4a8ba0c9ec6cba5c480 from BOM+HIMAWARI+GOES+METEOSAT over region AU_NSW_HORNSBY_33.7S_151.1E [Tile 3,3]."
+                           }
+                       ]
+}

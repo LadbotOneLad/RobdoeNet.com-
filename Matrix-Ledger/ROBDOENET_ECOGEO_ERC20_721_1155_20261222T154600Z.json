@@ -1,0 +1,49 @@
+﻿{
+    "registryType":  "ROBDOENET_UNIFIED_ECOGEO_ERC20_ERC721_ERC1155_ATTESTATION",
+    "primaryHost":  "RobdoeNet.com",
+    "ecosystemLayer":  "ecogeo",
+    "domainAnchor":  "aiagency101.pty",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-22T15:46:00.0099818Z",
+    "controlWallets":  [
+                           "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                           "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                           "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c"
+                       ],
+    "tokenStandards":  {
+                           "erc20":  {
+                                         "name":  "RobdoeNet EcoGeo Utility",
+                                         "symbol":  "RDN",
+                                         "supplyInvariant":  "52,000,000 (4x13=52 | 0.052x10=0.520)",
+                                         "decimals":  18
+                                     },
+                           "ecogeo":  {
+                                          "telemetry":  "BoM + Satellite + XYO Bound Witness",
+                                          "sector":  "Beverly Hills / Sydney NSW (-33.949, 151.081)"
+                                      },
+                           "erc1155":  {
+                                           "totalStates":  52,
+                                           "classes":  [
+                                                           "ID_1_FIRE_ARIES_SEASON",
+                                                           "ID_2_EARTH_TAURUS_SEASON",
+                                                           "ID_3_WIND_GEMINI_SEASON",
+                                                           "ID_4_WATER_CANCER_SEASON"
+                                                       ],
+                                           "weeksPerSeason":  13
+                                       },
+                           "erc721":  {
+                                          "edition":  "1 of 1",
+                                          "hashAlgo":  "SHA-512 + SHA-256",
+                                          "asset":  "RobdoeNet.com / ERC721.com",
+                                          "tokenId":  1
+                                      }
+                       },
+    "anchoredDagPow":  "00002c2a788b4fffca31aa8de80f3250ae5d8da4062b3af27660d118e3bd3f03",
+    "rootSha512":  "c78aa44cf4002fe27aff43be248b750546e1b5fb7785b40bbc5388a3d323371601bc0a5bb4942d9e04537ce99bf7733fb94d231c95d0cb658b4f570dfba922e8",
+    "rootSha256":  "842cc462ee2f09f6f837220302aefd4594bbbdee915691a6be43a98aa3a3cd9a"
+}

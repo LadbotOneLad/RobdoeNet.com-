@@ -1,0 +1,35 @@
+﻿{
+    "protocol":  "7200-QUANTUM-TRUE-NORTH-PIEZO-NOTARY",
+    "licensorEntity":  "RobdoeNet.com",
+    "engineeredBy":  "robdoe",
+    "scriptSelfSha256":  "8552a8109fd5b271efaa331e61149a035e63d049da939aa521183143d1efd20e",
+    "timestampUtc":  "2026-12-22T20:32:47.7881413Z",
+    "ladder7200":  {
+                       "subQuantumArcMin":  2.947035,
+                       "gregorianMacroYear":  365.2425,
+                       "dailySlipSec":  12,
+                       "driftBandArcMin":  3,
+                       "currentQuantumIndex":  6163,
+                       "thermostatState":  "TRUE_NORTH_COHERENCE_BAND",
+                       "quantumDivisor":  7200,
+                       "subQuantumSlipSec":  11.788141
+                   },
+    "piezoAstrometry":  {
+                            "trigonalLattice":  {
+                                                    "axis240":  -0.9922803995,
+                                                    "axis120":  0.6035399513,
+                                                    "axis0":  0.3887404482
+                                                },
+                            "precessionArcSecYr":  50.2,
+                            "quantizedMicroSteps":  26041,
+                            "microArcSec":  0.052,
+                            "quartzHz":  32768
+                        },
+    "notaryPayload":  "7200_QUANTUM_TRUE_NORTH_THERMOSTAT_SEAL",
+    "notarySha512":  "eb87a97e56f91b4e8bce530ebdd651f656adf18bb51343be4e8bec1ae80f8e0e2ded6b33d41d67c9bf9e569dd8c9100fa5fe6ab9bc1dc484e4dbe4a4413e13eb",
+    "notarySha256":  "b1aed1d64e424145485de0c52939120c9f5fe7ce04cd40ad270d4085220c18e9",
+    "ecdsaCurve":  "NIST-P384",
+    "ecdsaPublicKey":  "45435333300000006d3bbab32d67841d03633e1cbf1956a8a5c74b86d5f4bf457c86155526ff675825c6468d1f75eaf4dcaf33c4b7c31b4b36602d144e9f0eafa2a3f2d8322300eccd5d8da52586882adf4187659f2bd514d70c299c7d50eff34aa77294cd0f4751",
+    "ecdsaSignature":  "362656c043927e814207d9805c33bff3c5f15d62aab649c85f6d6655c5050027ca018b9c286463524a5b4ead7d3ee928bbb2a91c16eac02aca5f6afbb091244318e1fe4cc1e50d06b24232c7e9a90f0882fdbd4159bc066fa930b74a6f6804ce",
+    "ecdsaVerified":  true
+}

@@ -1,0 +1,18 @@
+﻿{
+    "sealType":  "ROBDOENET_14NODE_BFT_USD_AERO_ZODIAC_SEAL",
+    "primaryHost":  "RobdoeNet.com",
+    "domainAnchor":  "aiagency101.pty",
+    "engineeredBy":  "robdoe",
+    "exitReason":  "MANUAL_CTRL_C",
+    "bft":  "9/14",
+    "baseValueUSD":  250000,
+    "unit52USD":  4807.69,
+    "cdA":  0.61,
+    "crr":  0.012,
+    "invariant":  "4x13=52 | 0.052x10=0.520",
+    "startUTC":  "2026-12-22T13:50:17.4273453Z",
+    "endUTC":  "2026-12-22T13:52:31.6527770Z",
+    "totalCycles":  470,
+    "finalBftRoot":  "b1eee2a7a1e6f97b07b9015cd728c6a26a3105155727a6983e5c9ab9c87b69ee",
+    "ledgerFile":  "C:\\bitcoin-erc721\\Matrix-Ledger\\ROBDOENET_BFT_USD_LOOM_20261222T135017Z.jsonl"
+}

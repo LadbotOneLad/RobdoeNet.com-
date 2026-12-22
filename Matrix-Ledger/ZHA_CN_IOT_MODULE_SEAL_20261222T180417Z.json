@@ -1,0 +1,49 @@
+﻿{
+    "moduleType":  "ZHA_CHINESE_SMART_HOME_AUTOMATION_INTEGRATION",
+    "title":  "ZHA (中文智能家居自动化) - Chinese Smart Home Integration Guide",
+    "status":  "COMPLETE",
+    "version":  "1.0.0",
+    "primaryHost":  "RobdoeNet.com",
+    "erc721Domain":  "ERC721.com",
+    "domainAnchor":  "aiagency101.pty",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "attestedUTC":  "2026-12-22T18:04:17.9671083Z",
+    "ecosystems":  [
+                       "Tuya (涂鸦智能)",
+                       "Aqara (绿米)",
+                       "Mi Home (小米)",
+                       "Gree (格力)",
+                       "Midea (美的)",
+                       "Haier (海尔)",
+                       "Roborock (石头)",
+                       "Ecovacs (科沃斯)",
+                       "Loock (罗曼)"
+                   ],
+    "protocols":  [
+                      "WiFi 2.4GHz",
+                      "ZigBee",
+                      "NB-IoT",
+                      "LoRaWAN",
+                      "MQTT",
+                      "Cloud API"
+                  ],
+    "scenes":  [
+                   "Morning (早晨)",
+                   "Work Mode (工作模式)",
+                   "Sleep Mode (睡眠)",
+                   "Away Mode (离家)"
+               ],
+    "groups":  [
+                   "客厅 (Living Room)",
+                   "卧室 (Bedroom)",
+                   "厨房 (Kitchen)"
+               ],
+    "catalogModels":  "2,000+",
+    "rootSha512":  "0ea328162c8963e066bdb694dab3633030aecac1ea7e1a8dad73e4d451cf1f292ad641f787be2d5332fd3ce44c764d5e2302c72daf636f6a94b31662a7905a91",
+    "rootSha256":  "3756290cc06ed2b6589e820cd75c78bddbeb2d3adb8e569a284bff2e07d303a6"
+}

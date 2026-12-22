@@ -1,0 +1,54 @@
+﻿{
+    "blockType":  "CASCADED_SHA512_PLUS_SHA256_BLOCKDAG_POW_V1",
+    "primaryHost":  "RobdoeNet.com",
+    "erc721Domain":  "ERC721.com",
+    "domainAnchor":  "aiagency101.pty",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-22T15:45:03.9852473Z",
+    "dagTopology":  {
+                        "parentTips":  [
+                                           {
+                                               "artifact":  "MASTER_UNIFIED_SEAL_20261222T154241Z.json",
+                                               "sha256":  "d14189f9a247824de9ff68cc503499c1432fc2c608ea5be8638ae9d812b23e57",
+                                               "sha512":  "617de058b4d43a7b75a8301b9ffe9869b6fce4d4c7bd0ab07227da6cf0e45d0afe2ca7ced58c10601b810ad3e156998ccd5fee01e2ce2f02ca9a30ec092c5664"
+                                           },
+                                           {
+                                               "artifact":  "AIRBEND_TELEMETRY_20261222T154240Z.json",
+                                               "sha256":  "268d15c19f59f2d503708893b520490d1339a64f038a724be69cac86803eaa39",
+                                               "sha512":  "9d5977f1be9f0e597e025170b98f5ecbbf9e68609fb7d4975f1fb058076669f2d90f7b8a3af6bb10dc41f6a2780bc640c7ac065b38d85a21307e623ad5b15d50"
+                                           },
+                                           {
+                                               "artifact":  "BTREE_MERKLE_ROOT_20261222T154015Z.json",
+                                               "sha256":  "56ab2841b5f1b20850608b08e1aa21dea99ecc3689f8cafc86d019a787faecf4",
+                                               "sha512":  "ac1d1ff0c86063e1dfc1331979c3a6700224f8a23bb8d26e9fd2c74774531256ed040b078b5c7d01bfd0d4b9e24bcd01069419062f4963083c0e4357d151edc5"
+                                           },
+                                           {
+                                               "artifact":  "PERMANENT_ERC721_1OF1_WEB3_LOCK_20261222T153926Z.json",
+                                               "sha256":  "59502d3e9962020e8a2f98b6aa6804952caaf7f51abfd5ba40e06f8147a9a945",
+                                               "sha512":  "db37cd8ae17ad809d1e2b9210c31fe6c2727896034f14f30c81e225d1036ab299deac390a51a580086c0e1cdcbbbcff145ce8a7eaee916389fdfc6194b03f9be"
+                                           }
+                                       ],
+                        "parentTipsDigest":  "5c814e4664523157279043698107e39e53c48034727e23908eac9d44e1c39441",
+                        "parentCount":  4
+                    },
+    "merkleTree":  {
+                       "merkleRoot":  "6b87028b74d9476cb13e031f25c4eead58f8e19b9a1eb0c04773aef1ad5ad1eb",
+                       "hashAlgorithm":  "SHA256(SHA512(payload))",
+                       "leafCount":  78,
+                       "treeDepth":  7
+                   },
+    "proofOfWork":  {
+                        "elapsedMs":  177.72,
+                        "hashRateHashesSec":  40158,
+                        "difficultyPrefix":  "0000",
+                        "winningNonce":  7136,
+                        "blockPowSha256":  "00002c2a788b4fffca31aa8de80f3250ae5d8da4062b3af27660d118e3bd3f03",
+                        "blockPowSha512":  "ac571e0270ac88d76310055b2f0f9d1b9c961c9e2b838a7a10c0cc00106280a8a9911a5a8b345b484986b1a17d647be2d365dabc78bd3ba88b2784bf559438c0"
+                    },
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520"
+}

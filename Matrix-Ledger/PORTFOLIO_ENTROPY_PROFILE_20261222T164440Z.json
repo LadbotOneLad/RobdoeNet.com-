@@ -1,0 +1,50 @@
+﻿{
+    "attestationType":  "ROBDOENET_PORTFOLIO_ENTROPY_SNAPSHOT",
+    "primaryHost":  "RobdoeNet.com",
+    "engineeredBy":  "robdoe",
+    "attestedUTC":  "2026-12-22T16:44:40.8591437Z",
+    "profileData":  {
+                        "summary":  "Concentrated crypto portfolio with low diversification.",
+                        "holdings_count":  3,
+                        "holdings":  [
+                                         {
+                                             "asset":  "Ethereum",
+                                             "symbol":  "ETH",
+                                             "allocation_pct":  53.677
+                                         },
+                                         {
+                                             "asset":  "Hyperliquid",
+                                             "symbol":  "HYPE",
+                                             "allocation_pct":  25.387
+                                         },
+                                         {
+                                             "asset":  "Solana",
+                                             "symbol":  "SOL",
+                                             "allocation_pct":  20.936
+                                         }
+                                     ],
+                        "entropy":  {
+                                        "classification":  "low diversification",
+                                        "effective_number_of_equal_positions":  2.52,
+                                        "interpretation":  "The portfolio has three holdings but behaves more like approximately 2.52 equally sized positions because ETH dominates the allocation."
+                                    },
+                        "performance":  {
+                                            "window":  "7d",
+                                            "portfolio_return_pct":  5.4,
+                                            "asset_returns_pct":  {
+                                                                      "ETH":  6.59,
+                                                                      "HYPE":  5.23,
+                                                                      "SOL":  3.91
+                                                                  }
+                                        },
+                        "risk_profile":  {
+                                             "primary_concentration":  "ETH",
+                                             "primary_concentration_pct":  53.677,
+                                             "correlation_risk":  "high",
+                                             "description":  "All holdings are crypto assets, so the portfolio may move together during broad market rallies or sell-offs."
+                                         },
+                        "bottom_line":  "The portfolio\u0027s diversification is genuinely low, mainly because ETH represents more than half of the total allocation."
+                    },
+    "rootSha512":  "2b331725c5dfc3a0a77a2d35217bad604b81404e452b7a204df625ef2b7deebba46ba94e19ae577daa84879827747633bbe47aabcfe4bd8bac8a2033fca4912d",
+    "rootSha256":  "6b434f784ea325ce28bcbfb5f8a87782937996e15242c5a84e9a1277fa98cd6e"
+}

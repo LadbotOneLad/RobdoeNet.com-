@@ -1,0 +1,33 @@
+﻿{
+    "protocol":  "XYO-EXTERNAL-SATELLITE-ORACLE",
+    "licensorEntity":  "RobdoeNet.com",
+    "xyoResolution":  "aiagency101.xyo",
+    "domainAnchor":  "aiagency101.pty",
+    "engineeredBy":  "robdoe",
+    "timestampUtc":  "2026-12-22T19:07:04.0018196Z",
+    "telemetryStatus":  {
+                            "spaceWeather":  "NOAA_OFFLINE_FALLBACK",
+                            "orbital":  "DETERMINISTIC_EPHEMERIS_FALLBACK"
+                        },
+    "satelliteData":  {
+                          "satellite":  "ISS_ZARYA_25544_FALLBACK",
+                          "latitude":  -50.157598,
+                          "longitude":  88.133333,
+                          "altitude_km":  418.5,
+                          "velocity_kmh":  27580,
+                          "visibility":  "ephemeris",
+                          "epoch_unix":  1797966422
+                      },
+    "spaceWeather":  {
+                         "source":  "NOAA_FALLBACK",
+                         "observedUtc":  "2026-12-22T19:07:04.0018196Z",
+                         "kpIndex":  2.33,
+                         "aRunning":  9
+                     },
+    "yinYangBalance":  {
+                           "Yin":  0.2201,
+                           "Yang":  0.7799
+                       },
+    "boundWitness512":  "3ccd7bccb586e52fcd1ff92e20fa037c05e2ab31141795ffc51e101d025ae5b150e320f76b835dd654e53e82a463f9f3d34ab969d948136c8b3012e796d5250e",
+    "boundWitness256":  "09a09aed1f02e45483a142b441c7a11b7f50badcc979c30db3487f365257b0d8"
+}

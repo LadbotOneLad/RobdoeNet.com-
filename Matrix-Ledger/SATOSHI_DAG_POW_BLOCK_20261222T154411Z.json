@@ -1,0 +1,49 @@
+﻿{
+    "blockType":  "SATOSHI_MERKLE_BLOCKDAG_POW_V1",
+    "primaryHost":  "RobdoeNet.com",
+    "erc721Domain":  "ERC721.com",
+    "domainAnchor":  "aiagency101.pty",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-22T15:44:11.8196845Z",
+    "dagTopology":  {
+                        "parentTips":  [
+                                           {
+                                               "artifact":  "MASTER_UNIFIED_SEAL_20261222T154241Z.json",
+                                               "sha256":  "d14189f9a247824de9ff68cc503499c1432fc2c608ea5be8638ae9d812b23e57"
+                                           },
+                                           {
+                                               "artifact":  "AIRBEND_TELEMETRY_20261222T154240Z.json",
+                                               "sha256":  "268d15c19f59f2d503708893b520490d1339a64f038a724be69cac86803eaa39"
+                                           },
+                                           {
+                                               "artifact":  "BTREE_MERKLE_ROOT_20261222T154015Z.json",
+                                               "sha256":  "56ab2841b5f1b20850608b08e1aa21dea99ecc3689f8cafc86d019a787faecf4"
+                                           },
+                                           {
+                                               "artifact":  "PERMANENT_ERC721_1OF1_WEB3_LOCK_20261222T153926Z.json",
+                                               "sha256":  "59502d3e9962020e8a2f98b6aa6804952caaf7f51abfd5ba40e06f8147a9a945"
+                                           }
+                                       ],
+                        "parentTipsDigest":  "b8e734e5b0e4b07637e5236b29f5e4e18d382cd9c9174462b8d533db7a80aedf",
+                        "parentCount":  4
+                    },
+    "merkleTree":  {
+                       "merkleRoot":  "f87e78edb9b43edc83c6e633c12f565ffd591b6db44aa21ac815e759f2005863",
+                       "hashAlgorithm":  "Double-SHA256 (SHA256d)",
+                       "leafCount":  78,
+                       "treeDepth":  7
+                   },
+    "proofOfWork":  {
+                        "blockPowHash":  "000055ed2a334dd2ab103cc12cd181d752d9c4e495eeedd1d96cc36992d516d1",
+                        "hashRateHashesSec":  44590,
+                        "winningNonce":  60186,
+                        "difficultyPrefix":  "0000",
+                        "elapsedMs":  1349.78
+                    },
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520"
+}

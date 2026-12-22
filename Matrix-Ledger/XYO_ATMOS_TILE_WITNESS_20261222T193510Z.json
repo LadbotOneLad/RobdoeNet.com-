@@ -1,0 +1,112 @@
+﻿{
+    "protocol":  "XYO-ATMOSPHERIC-SUBFRAME-WITNESS",
+    "licensorEntity":  "RobdoeNet.com",
+    "xyoResolution":  "aiagency101.xyo",
+    "engineeredBy":  "robdoe",
+    "timestampUtc":  "2026-12-22T19:35:10.6724070Z",
+    "ingestionMode":  "SYNTHETIC_RADIANCE_MATRIX_FALLBACK",
+    "satellite":  "HIMAWARI-9_AHI_BOM",
+    "spectralBand":  "B13_IR_10.4um",
+    "region":  "AU_NSW_HORNSBY_33.7S_151.1E",
+    "gridDimensions":  "4x4",
+    "frameMerkleRoot":  "43913e609e2b92d4a10e0a473ac4552255933d0b3fbeb8fd9e37f5a61d8d79c7",
+    "boundWitnessHash":  "2ef67e42d7ac0c6d6479ec2516741a34fd19f5ca15af68a6e85edf6a30280656",
+    "subFrameTiles":  [
+                          {
+                              "TileCoord":  "0,0",
+                              "ByteSpan":  "0..5",
+                              "PixelHash":  "4082e74dea2c2b59e6de352a99407fc01d51216ad1b3234cac863bd9495adaa5",
+                              "TileHash":  "1dc3742697029180645f1e60802abc88cd2f5939a8a0ac479761b1a9acf8e721"
+                          },
+                          {
+                              "TileCoord":  "0,1",
+                              "ByteSpan":  "6..11",
+                              "PixelHash":  "9d351170116d4bf73f1f151effba4537f1ee653b0962cccf72a203fc3b18058c",
+                              "TileHash":  "c69bdd5dd69e6ff9f22d63eb939ece2e97e94a5c45acd8fd2c01325ae2977708"
+                          },
+                          {
+                              "TileCoord":  "0,2",
+                              "ByteSpan":  "12..17",
+                              "PixelHash":  "dc28b029925700ad056466f0a651ce3fbf67b2e8f8b2871aa650600ca1b65f32",
+                              "TileHash":  "9751fbfb092e91e747324a4689e1489e3d935a640ed359bb38c5d27654183e8d"
+                          },
+                          {
+                              "TileCoord":  "0,3",
+                              "ByteSpan":  "18..23",
+                              "PixelHash":  "a53071218bd3c279ea5060cf73b234143680ab1f41f48e240ea2741ae5157249",
+                              "TileHash":  "734f480f460036b1594b28ead91ec043e52cf7d8c0cbeff605883bcc1d5617bf"
+                          },
+                          {
+                              "TileCoord":  "1,0",
+                              "ByteSpan":  "24..29",
+                              "PixelHash":  "7fa826691f21395b77a4f6abac2c2d10f4fc7684b04a2421f2327a03a83c27e3",
+                              "TileHash":  "c7c5bca217637bad69a06ec054c934b3883f34ed290b3a6f8ab560eb16c04384"
+                          },
+                          {
+                              "TileCoord":  "1,1",
+                              "ByteSpan":  "30..35",
+                              "PixelHash":  "fa16757fa06ed211006811bc560215784a82615216564da8b033e7cb3e0570dc",
+                              "TileHash":  "1b99c75b9f7f7e4fd94d66eea73101fcf5b1ec84554263cf9aeb9d70e5b729be"
+                          },
+                          {
+                              "TileCoord":  "1,2",
+                              "ByteSpan":  "36..41",
+                              "PixelHash":  "532eb595411d05a000e97dc89803a28df4c944c00a8a6cc6dd5777352b783ef6",
+                              "TileHash":  "634e0d8e9d10fec9734ed25b312acc6361f4bdc6f9ac87d878035c257b0b8032"
+                          },
+                          {
+                              "TileCoord":  "1,3",
+                              "ByteSpan":  "42..47",
+                              "PixelHash":  "d4f138316f0ad140d18e75f29d4d95d17d3412f6c359b6888a80e30a8115a7f9",
+                              "TileHash":  "521e7414879d0c90daef18e5773270c248f990438470789c0ca7cf4dbda02d02"
+                          },
+                          {
+                              "TileCoord":  "2,0",
+                              "ByteSpan":  "48..53",
+                              "PixelHash":  "65fd265457b4bb733ae36d20b201b4b59fdcebd2ef70ab80498e804a636f065d",
+                              "TileHash":  "40d662d500fcea17a54ce50552015bec5981af354e5547fe95691db4fdc729b3"
+                          },
+                          {
+                              "TileCoord":  "2,1",
+                              "ByteSpan":  "54..59",
+                              "PixelHash":  "d564b12ba3a5fb077479b0d42f7567ae01bc81a59f1605d1e6abcdfad2b19b47",
+                              "TileHash":  "f3d279f5861bd1169c37e23fbde52a3bc0d987e838a789585c4929a194aeb3c8"
+                          },
+                          {
+                              "TileCoord":  "2,2",
+                              "ByteSpan":  "60..65",
+                              "PixelHash":  "ce7bb1b0456b3a033b25c3b16abe8d99e351947cac7f233087fb5fb350ee5485",
+                              "TileHash":  "e25b1f2b0ee441b50317aea9a2ca928061562f1658b76c1db27f4b39fd629995"
+                          },
+                          {
+                              "TileCoord":  "2,3",
+                              "ByteSpan":  "66..71",
+                              "PixelHash":  "57c636ea7d3394867dc5c7a9eb18899ce60d98055e726a04c4bbdd886d5b939b",
+                              "TileHash":  "bf08cf616c6fc43aa3b06d9f4bd04fde66dd3f6c38d9f2eb41c9265a07f3a193"
+                          },
+                          {
+                              "TileCoord":  "3,0",
+                              "ByteSpan":  "72..77",
+                              "PixelHash":  "dac7f6e178ff0f3b8e9f7e6a597c03bb69766059274d8538d291d4dadb66e78d",
+                              "TileHash":  "6e3dbf2d5a70561e17e2287b15b1164d78a559f5bd92c7b6bc7cbcddb4e714cb"
+                          },
+                          {
+                              "TileCoord":  "3,1",
+                              "ByteSpan":  "78..83",
+                              "PixelHash":  "fccd59980826cac1ecd4f7d7895b49fe63007e0a5c0c0d0aa84becf3bdad94b1",
+                              "TileHash":  "2fadfe1085862c361b0dba67d211e2568e3750a68a77f2a16ef7f654afbea0c1"
+                          },
+                          {
+                              "TileCoord":  "3,2",
+                              "ByteSpan":  "84..89",
+                              "PixelHash":  "c4a841e383a3fcaeb8a8a901ef75dba67ecd28cec06c2c8171cd88d957b3e941",
+                              "TileHash":  "857e482a582ef35ccf9fbcf801c944be538db7c3a327595d6f9433b63defe59e"
+                          },
+                          {
+                              "TileCoord":  "3,3",
+                              "ByteSpan":  "90..94",
+                              "PixelHash":  "cb9f1684daa9e58950ed020decdbe7a7b74803487d5dadf19bea5398b88e68fb",
+                              "TileHash":  "554af006c55f1738d5d313bc13995caccf10775ec885f2377627a1ac5d4a79d1"
+                          }
+                      ]
+}

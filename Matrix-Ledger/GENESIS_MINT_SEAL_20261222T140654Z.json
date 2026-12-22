@@ -1,0 +1,21 @@
+﻿{
+    "mintType":  "ROBDOENET_GENESIS_MINT_ATTESTATION",
+    "status":  "GENESIS_MINTED",
+    "primaryHost":  "RobdoeNet.com",
+    "domainAnchor":  "aiagency101.pty",
+    "witnesses":  [
+                      {
+                          "role":  "WITNESS_PRIMARY",
+                          "domain":  "robdoe.com"
+                      },
+                      {
+                          "role":  "WITNESS_SECONDARY",
+                          "domain":  "robdertdoe.pw"
+                      }
+                  ],
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-22T14:06:54.2171352Z",
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520",
+    "priorLedgerHash":  "A24E256E4907A8A0EE0AF57A294CFBD961A36440B6329A7504CB9B84F574CBB4",
+    "genesisMintRoot":  "70f97a77724a8a78d897f95411974856362544207bc89f7fa1cf4c24458a1022"
+}

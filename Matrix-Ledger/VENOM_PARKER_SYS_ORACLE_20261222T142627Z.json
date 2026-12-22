@@ -1,0 +1,72 @@
+﻿{
+    "oracleType":  "ROBDOENET_VENOM_PARKER_NETWORK_SYSTEM_ORACLE",
+    "primaryHost":  "RobdoeNet.com",
+    "domainAnchor":  "aiagency101.pty",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-22T14:26:27.6545394Z",
+    "machineName":  "AI",
+    "activeInterfaces":  [
+                             {
+                                 "InterfaceAlias":  "Local Area Connection* 2",
+                                 "IPAddress":  "169.254.174.233",
+                                 "PrefixLength":  16
+                             },
+                             {
+                                 "InterfaceAlias":  "Local Area Connection* 1",
+                                 "IPAddress":  "169.254.38.21",
+                                 "PrefixLength":  16
+                             },
+                             {
+                                 "InterfaceAlias":  "Bluetooth Network Connection",
+                                 "IPAddress":  "169.254.75.249",
+                                 "PrefixLength":  16
+                             },
+                             {
+                                 "InterfaceAlias":  "Cellular",
+                                 "IPAddress":  "169.254.160.0",
+                                 "PrefixLength":  16
+                             },
+                             {
+                                 "InterfaceAlias":  "Wi-Fi",
+                                 "IPAddress":  "192.168.1.104",
+                                 "PrefixLength":  24
+                             }
+                         ],
+    "listeningPorts":  [
+                           22,
+                           135,
+                           139,
+                           445,
+                           4173,
+                           5040,
+                           8080,
+                           8888,
+                           11434,
+                           31334,
+                           31337,
+                           49664,
+                           49665,
+                           49666,
+                           49667,
+                           49668,
+                           49669,
+                           49672,
+                           60496
+                       ],
+    "establishedLinks":  25,
+    "memoryFreeMB":  17924.4,
+    "memoryTotalMB":  32494.8,
+    "topEnergyProcs":  [
+                           "chrome(594MB)",
+                           "MsMpEng(424MB)",
+                           "chrome(1080MB)",
+                           "System(0MB)",
+                           "chrome(320MB)"
+                       ],
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520",
+    "oracleRootSHA256":  "a046e61d20ec8ea30657769c7ba4c2e5418c1cd49a49ab500c913e579c4cfdad"
+}

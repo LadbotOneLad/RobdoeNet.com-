@@ -7,7 +7,7 @@ param(
   [string[]]$Repos       = @(
     "C:\RobdoeNet.com",
     "C:\bitcoin-erc721",
-    "C:\ERC721-"
+    "C:\ERC721-", "C:\RobdoeNet.com-"
     ),
   [string]$SignerKeyPath = "$HOME\.ssh\id_robdoe_signer"
 )
@@ -109,6 +109,7 @@ foreach ($Repo in $Repos) {
 Write-Host "=== ROBDOENET.COM // PROFESSIONAL GIT SEAL & PUSH ===" -ForegroundColor Green
 Write-Host "Sync Root SHA-256 : $SyncRoot" -ForegroundColor Cyan
 $Results | Format-Table Repository, Branch, Head, Tag, Status -AutoSize
+
 
 
 

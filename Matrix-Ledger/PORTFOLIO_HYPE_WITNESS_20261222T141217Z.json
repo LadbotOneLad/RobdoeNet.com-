@@ -1,0 +1,21 @@
+﻿{
+    "witnessType":  "ROBDOENET_CSV_PORTFOLIO_SNAPSHOT_WITNESS",
+    "primaryHost":  "RobdoeNet.com",
+    "domainAnchor":  "aiagency101.pty",
+    "witnesses":  [
+                      "robdoe.com",
+                      "robdertdoe.pw"
+                  ],
+    "engineeredBy":  "robdoe",
+    "attestedUTC":  "2026-12-22T14:12:17.4695365Z",
+    "sourceSnapshotTime":  "2026-12-11 20:08:57 UTC+11:00",
+    "acquisitionTime":  "2026-10-17 08:25:00 UTC+11:00",
+    "asset":  "Hyperliquid (HYPE)",
+    "amount":  4450577.00,
+    "avgBuyPriceUSD":  80.26,
+    "costBasisUSD":  357203310.02,
+    "snapshotPriceUSD":  58.52,
+    "totalValueUSD":  260441656.85,
+    "unrealizedPnlUSD":  -96761653.17,
+    "snapshotSHA256":  "cc073d1c5006b7f0af0e832879d6069ebff72ea26eb66db187ac2ac2be2ca88e"
+}

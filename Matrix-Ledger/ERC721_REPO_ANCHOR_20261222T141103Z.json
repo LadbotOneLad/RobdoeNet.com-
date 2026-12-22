@@ -1,0 +1,16 @@
+﻿{
+    "anchorType":  "ROBDOENET_ERC721_REPO_WITNESS",
+    "primaryHost":  "RobdoeNet.com",
+    "domainAnchor":  "aiagency101.pty",
+    "witnesses":  [
+                      "robdoe.com",
+                      "robdertdoe.pw"
+                  ],
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-22T14:11:03.1742141Z",
+    "localPath":  "C:\\ERC721-",
+    "remoteOrigin":  "https://github.com/LadbotOneLad/ERC721-.git",
+    "branch":  "main",
+    "headCommit":  "f463f4ba377ae37d098efc08b22f6199d620f8eb",
+    "anchorSHA256":  "4d4141e10c632e74312ab3a32295cae048bbfbff36d754b9fdddc77f1b70ae55"
+}

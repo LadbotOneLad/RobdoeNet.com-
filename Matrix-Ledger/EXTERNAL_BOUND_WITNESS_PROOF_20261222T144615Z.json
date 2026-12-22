@@ -1,0 +1,28 @@
+﻿{
+    "proofType":  "ROBDOENET_EXTERNAL_DERIVED_BOUND_WITNESS_PROOF",
+    "primaryHost":  "RobdoeNet.com",
+    "domainAnchor":  "aiagency101.pty",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "attestedUTC":  "2026-12-22T14:46:15.1369280Z",
+    "localTmrRootHash":  "216db8c8ec6dc7660e078646a9dc18dbeff14d24218054d584c6af0e289f58f8",
+    "externalWitnesses":  {
+                              "usgsSeismic":  {
+                                                  "summary":  "M4.1 @ 68 km WNW of Happy Valley, Alaska (2026-12-22T14:26:53.7780000Z)",
+                                                  "sha256":  "4d116d0352fb7946bac017465ec0d374529f02f71155d5dd886af81aaefdd68b"
+                                              },
+                              "bomAtmospheric":  {
+                                                     "summary":  "Sydney Airport | QNH:1010.4hPa | Temp:22.9C | Wind:NE@13kmh",
+                                                     "sha256":  "186fe0d218b0b511772274f08840b2867e8554dbd76608c82fbcd1c1c3610294"
+                                                 },
+                              "satelliteSolar":  {
+                                                     "summary":  "UNAVAILABLE",
+                                                     "sha256":  "0000000000000000000000000000000000000000000000000000000000000000"
+                                                 }
+                          },
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520",
+    "boundWitnessSHA256":  "6855dc028700b18c1004b0ebc924f833c1ce5797fc8a8b25d69cdbc7ad73830d"
+}

@@ -1,0 +1,20 @@
+﻿{
+    "licenseType":  "ROBDOENET_AI_ENTITY_INTEROPERABILITY_EULA",
+    "licensorEntity":  "RobdoeNet.com",
+    "erc721Domain":  "ERC721.com",
+    "domainAnchor":  "aiagency101.pty",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "issuedUTC":  "2026-12-22T18:09:34.0516024Z",
+    "coveredBrands":  [
+                          "AIWA",
+                          "Mirabella",
+                          "Panasonic"
+                      ],
+    "eulaRootSha512":  "ca4f9ca8eee069c6851ab66864d08782ab914959c0a38c2eb38b770d5641ee58d04f7fdbc26bd5d36f8e918bd7177e4ff50e5b5bd2d5b953777647c0c67cd835",
+    "eulaRootSha256":  "620596575fce28953c7c1c21f7c7c857dd5dd35f03a8dedb6e9e173c68138ed6"
+}

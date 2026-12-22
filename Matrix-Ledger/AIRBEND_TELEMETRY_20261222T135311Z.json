@@ -1,0 +1,19 @@
+﻿{
+    "telemetryType":  "ROBDOENET_AIRBEND_ATMOSPHERIC_WITNESS",
+    "feedSource":  "OpenMeteo_Live_Fallback",
+    "host":  "RobdoeNet.com",
+    "anchor":  "aiagency101.pty",
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-22T13:53:11.4232608Z",
+    "station":  "Beverly Hills / Sydney Sector (-33.949, 151.081)",
+    "coordinates":  {
+                        "lat":  -33.949,
+                        "lon":  151.081
+                    },
+    "windDir":  "N/A",
+    "windSpeedKmh":  0,
+    "windGustKmh":  0,
+    "pressureHpa":  1013.2,
+    "airTempC":  20,
+    "airRootHash":  "1864b7b6f9828a0ef3a0cb4608b5e85dad4e56747f777c3c38171ea974141510"
+}

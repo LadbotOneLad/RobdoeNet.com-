@@ -1,0 +1,34 @@
+﻿{
+    "licenseType":  "ROBDOENET_AI_ENTITY_INTEROPERABILITY_EULA",
+    "licensorEntity":  "RobdoeNet.com",
+    "erc721Domain":  "ERC721.com",
+    "domainAnchor":  "aiagency101.pty",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "issuedUTC":  "2026-12-22T18:05:46.7764278Z",
+    "coveredBridges":  [
+                           {
+                               "scope":  "Local AV / Audio Control Wrapper",
+                               "brand":  "AIWA",
+                               "upstreamRights":  "Reserved by AIWA rights holders"
+                           },
+                           {
+                               "scope":  "Mirabella Genio Local Smart IoT Bridge",
+                               "brand":  "Mirabella",
+                               "upstreamRights":  "Reserved by Mirabella International"
+                           },
+                           {
+                               "scope":  "Panasonic Smart Appliance / AV Bridge",
+                               "brand":  "Panasonic",
+                               "upstreamRights":  "Reserved by Panasonic Holdings"
+                           }
+                       ],
+    "eulaDocumentPath":  "C:\\RobDoe\\docs\\ROBDOENET_AI_ENTITY_EULA.md",
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520",
+    "eulaRootSha512":  "2af2ad65a45fba63f98769b644c11a519d371d03cc1236f065eaa799a3935f43f480354b1e58acef5d1542ce6510413e58587c47f3047e1b5e7f5f5d43865e65",
+    "eulaRootSha256":  "a59dd0aaf42e77d389ee6e85bb4d60e32c201e637f3d9390fd85e19d080c4d77"
+}

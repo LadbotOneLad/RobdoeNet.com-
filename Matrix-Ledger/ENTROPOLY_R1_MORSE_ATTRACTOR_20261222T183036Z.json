@@ -1,0 +1,141 @@
+﻿{
+    "protocol":  "ENTROPOLY-R1",
+    "primaryHost":  "RobdoeNet.com",
+    "erc721Domain":  "ERC721.com",
+    "domainAnchor":  "aiagency101.pty",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-22T18:30:36.9597286Z",
+    "languages":  [
+                      "Te Reo Māori (Ngāpuhi)",
+                      "Gamilaraay (Murri / Koori)",
+                      "中文 (简体)",
+                      "日本語"
+                  ],
+    "morseSealRaw":  ". -. - .-. --- .--. --- .-.. -.-- -....- .-. .---- / ..-. ----- -...- .- .-. --. -- .- -..- / ... .---- -...- -.-. -.--. ..-. ----- --..-- -.. -.--.- / ... -. -....- -...- ... -. .-.--.- -- -.--. .... ..--- ..... -.... -.--. -.. .--.-. ... -. -.--.- -.--.- / ... .. --. -- .- -. -...- .... ..--- ..... -.... / ... -. .-.-. .---- -...- .-. -.--. ... -. -....- -.--.- / .... -- . - .- -.--. -. -.--.- -...- .... -- . - .- -.--. -. -....- .---- -.--.- / ... .-.-.- -...- ... -. .-.-.- / -.- --- .-. . / - ..- .- -.- .. .-. .. / -.- --- .-. . / -- .- -. .- / -.- .- / .--. ..- -- .- ..- / - . / .- - .-. .- -.- - .- / .-.-.- -.-.",
+    "morseDecoded":  "ENTROPOLY-R1 F0=ARGMAX S1=C(F0;D) SN-=SN.-.--.-M(H256(D@SN)) SIGMAN=H256 SN+1=R(SN-) HMETA(N)=HMETA(N-1) S.=SN. KORE TUAKIRI KORE MANA KA PUMAU TE ATRAKTA .C",
+    "attractorState":  {
+                           "S_star_sha512":  "a342ad6c2b92112acdcd960210ed6d060401c10e975165c51eeb5c5d3f6ad1d48e21528316bdc2529e026e2752eeb7b9041c97f787f4d7233ba10bc16b91d404",
+                           "S_star_sha256":  "2c85ffa8a4ea80e3405e0da830ad2e1e7e815efe9edc0228ce141e44c7c06913",
+                           "convergedStep":  16,
+                           "H_meta_fixed":  3.955378
+                       },
+    "collapseTrace":  [
+                          {
+                              "n":  1,
+                              "S_n":  "48e5b52b4976fc0a",
+                              "Sigma_n":  "e22a05c10d338460",
+                              "S_next":  "9d6eb5c7e77936f1",
+                              "H_meta":  3.928824
+                          },
+                          {
+                              "n":  2,
+                              "S_n":  "9d6eb5c7e77936f1",
+                              "Sigma_n":  "67c129ed2cb3ee79",
+                              "S_next":  "7c22147f93064869",
+                              "H_meta":  3.868845
+                          },
+                          {
+                              "n":  3,
+                              "S_n":  "7c22147f93064869",
+                              "Sigma_n":  "13bf5475fe2c4b4f",
+                              "S_next":  "11722eb8f6084169",
+                              "H_meta":  3.826014
+                          },
+                          {
+                              "n":  4,
+                              "S_n":  "11722eb8f6084169",
+                              "Sigma_n":  "05ff1bd0e0b10ceb",
+                              "S_next":  "9ba6b7766d7c3488",
+                              "H_meta":  3.889249
+                          },
+                          {
+                              "n":  5,
+                              "S_n":  "9ba6b7766d7c3488",
+                              "Sigma_n":  "4a91ab8ebaa668a1",
+                              "S_next":  "b5125db9d35b1d66",
+                              "H_meta":  3.913058
+                          },
+                          {
+                              "n":  6,
+                              "S_n":  "b5125db9d35b1d66",
+                              "Sigma_n":  "944f7e4db32b6155",
+                              "S_next":  "f7d49dc5f068e9bf",
+                              "H_meta":  3.92216
+                          },
+                          {
+                              "n":  7,
+                              "S_n":  "f7d49dc5f068e9bf",
+                              "Sigma_n":  "1718ba75bcbe3166",
+                              "S_next":  "8b9612d642504067",
+                              "H_meta":  3.910151
+                          },
+                          {
+                              "n":  8,
+                              "S_n":  "8b9612d642504067",
+                              "Sigma_n":  "106069f81e48b363",
+                              "S_next":  "be475a90a2543288",
+                              "H_meta":  3.938451
+                          },
+                          {
+                              "n":  9,
+                              "S_n":  "be475a90a2543288",
+                              "Sigma_n":  "d037083eb71a5386",
+                              "S_next":  "82a7cebff0365254",
+                              "H_meta":  3.915957
+                          },
+                          {
+                              "n":  10,
+                              "S_n":  "82a7cebff0365254",
+                              "Sigma_n":  "72b4fe32b2157c4d",
+                              "S_next":  "bd152f5b98e9d3dc",
+                              "H_meta":  3.897801
+                          },
+                          {
+                              "n":  11,
+                              "S_n":  "bd152f5b98e9d3dc",
+                              "Sigma_n":  "658078b9830c5257",
+                              "S_next":  "b342d22aa1f18767",
+                              "H_meta":  3.96409
+                          },
+                          {
+                              "n":  12,
+                              "S_n":  "b342d22aa1f18767",
+                              "Sigma_n":  "2f929cd11f7e537e",
+                              "S_next":  "21f022118c0a5fe6",
+                              "H_meta":  3.88889
+                          },
+                          {
+                              "n":  13,
+                              "S_n":  "21f022118c0a5fe6",
+                              "Sigma_n":  "8725a75e9f54da52",
+                              "S_next":  "b7e4697a9c62aa56",
+                              "H_meta":  3.892565
+                          },
+                          {
+                              "n":  14,
+                              "S_n":  "b7e4697a9c62aa56",
+                              "Sigma_n":  "bc4e697b7b1fe16e",
+                              "S_next":  "0c24fe0959353e11",
+                              "H_meta":  3.926095
+                          },
+                          {
+                              "n":  15,
+                              "S_n":  "0c24fe0959353e11",
+                              "Sigma_n":  "5c6662e87bb2e0c8",
+                              "S_next":  "85dd0747726e5540",
+                              "H_meta":  3.858551
+                          },
+                          {
+                              "n":  16,
+                              "S_n":  "85dd0747726e5540",
+                              "Sigma_n":  "6bba5890b92b992d",
+                              "S_next":  "af71fb8315fa1996",
+                              "H_meta":  3.955378
+                          }
+                      ]
+}

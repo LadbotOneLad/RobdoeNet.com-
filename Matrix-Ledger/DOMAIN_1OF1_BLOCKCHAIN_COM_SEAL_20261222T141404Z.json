@@ -1,0 +1,16 @@
+﻿{
+    "assetClass":  "1_OF_1_BLOCKCHAIN_COM_DOMAIN",
+    "edition":  "1 of 1",
+    "tokenStandard":  "ERC-721 / Hybrid DNS + Web3 Domain Asset",
+    "primaryDomain":  "RobdoeNet.com",
+    "domainAnchor":  "aiagency101.pty",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "mintedUTC":  "2026-12-22T14:14:04.7960718Z",
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520",
+    "priorLedgerRoot":  "E78822011E888C8D0CC29990BE7CD96E96C645959D300D815B65C472510265CF",
+    "tokenGenesisHash":  "ec098336127be35094ff44fc31350ff8f9d1ba963091cc3997175a1ee1a4776c"
+}

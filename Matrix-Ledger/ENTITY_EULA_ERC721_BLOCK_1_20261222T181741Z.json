@@ -1,0 +1,28 @@
+﻿{
+    "licensorEntity":  "RobdoeNet.com",
+    "erc721Domain":  "ERC721.com",
+    "webAnchor":  "AiAgency101.pw",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "eulaRootSha512":  "7c629970c2db6ddc35a3935d3e0748043fa42c747dfbbcb61a552f234af160dee9739d5d2646bc1468c2905c70ce05255d626084a111c2307207bb11f46a6a38",
+    "eulaRootSha256":  "37cf3da60866da08441e9b39cf52aa630ebe599358796447a87ff02852d8c8ec",
+    "scriptSelfSha256":  "8dab0c3f71bd7770225ca9109492ce945d1fcd5007d9920a33ad297ecf104f5f",
+    "Height":  1,
+    "PrevHash":  "37cf3da60866da08441e9b39cf52aa630ebe599358796447a87ff02852d8c8ec",
+    "BlockHash":  "4081d982dcd9669e1a40b392188424f1ac01e21fd2243107e20a64ee635236f4",
+    "TokenHash":  "a9e2e38a3a53bcbf971bec2d74794e814e35e0067214ad77413c296f23d3c2a9",
+    "ProposerSig":  "b17b0d25a544498983139f8aa50a701f2c324c5706da5bb38c4c556e9ff7e38979af6f2d95542d49b231d005ad5303f010a011a454b1704cd2bbecd98600bc9c",
+    "Quorum":  "LOCAL",
+    "Metadata":  {
+                     "name":  "RobdoeNet.com #1",
+                     "external_url":  "https://AiAgency101.pw",
+                     "licensor":  "RobdoeNet.com",
+                     "xyo":  "aiagency101.xyo",
+                     "eula256":  "37cf3da60866da08441e9b39cf52aa630ebe599358796447a87ff02852d8c8ec",
+                     "script256":  "8dab0c3f71bd7770225ca9109492ce945d1fcd5007d9920a33ad297ecf104f5f"
+                 }
+}

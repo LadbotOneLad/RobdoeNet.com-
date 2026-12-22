@@ -1,0 +1,36 @@
+﻿{
+    "lockType":  "PERMANENT_ERC721_1OF1_DOMAIN_AND_WEB3_WALLET_ATTESTATION",
+    "status":  "PERMANENTLY_LOCKED_AND_SIGNED",
+    "edition":  "1 of 1",
+    "tokenId":  1,
+    "primaryHost":  "RobdoeNet.com",
+    "erc721Domain":  "ERC721.com",
+    "domainAnchor":  "aiagency101.pty",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "lockedUTC":  "2026-12-22T15:39:26.1546202Z",
+    "controlWallets":  [
+                           {
+                               "custody":  "Self-Custody",
+                               "address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                               "slot":  "W1"
+                           },
+                           {
+                               "custody":  "Self-Custody",
+                               "address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                               "slot":  "W2"
+                           },
+                           {
+                               "custody":  "Custody Lite",
+                               "address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                               "slot":  "W3"
+                           }
+                       ],
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520",
+    "priorLedgerRoot":  "EE231961767E3C59F9220FC7F46982C51E21FBDBF9EDF41EBFE33982A3C405C8",
+    "permanentLockRoot":  "3a0c784d04662527232defa20e4bbd771a847511f2f207822b7abd81a1b13bbc"
+}

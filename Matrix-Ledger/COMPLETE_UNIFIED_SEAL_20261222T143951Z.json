@@ -1,0 +1,28 @@
+﻿{
+    "sealType":  "ROBDOENET_COMPLETE_ALL_IN_ONE_ATTESTATION",
+    "primaryHost":  "RobdoeNet.com",
+    "domainAnchor":  "aiagency101.pty",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-22T14:39:51.1056769Z",
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520 | 5.20GHz Qubit | 1200kg PureAero",
+    "barometricAndBio":  {
+                             "acousticHz":  109.691,
+                             "bioPhase":  "150:0.107892 | 250:0.179197 | 80:0.540191",
+                             "wind":  "NE@13kmh",
+                             "qnhHpa":  1010.4,
+                             "tempC":  22.9
+                         },
+    "venomParkerOracle":  {
+                              "interfaces":  "Local Area Connection* 2:169.254.174.233;Local Area Connection* 1:169.254.38.21;Bluetooth Network Connection:169.254.75.249;Cellular:169.254.160.0;Wi-Fi:192.168.1.104",
+                              "ports":  "22,135,139,445,4173,5040,8080,8888,11434,31334,31337,49664,49665,49666,49667,49668,49669,49672,60496",
+                              "established":  18,
+                              "memTotalMB":  32494.8,
+                              "memFreeMB":  18465.5
+                          },
+    "artifactsFolded":  58,
+    "completeRootHash":  "2cfb9518b40a54915c8833b348f06ea6900f72efcfe7a873b62f8a7aa14fc5e5"
+}

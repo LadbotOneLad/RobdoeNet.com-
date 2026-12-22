@@ -1,0 +1,17 @@
+﻿{
+    "sealType":  "ROBDOENET_14NODE_BFT_PURE_AERO_ZODIAC_SEAL",
+    "primaryHost":  "RobdoeNet.com",
+    "domainAnchor":  "aiagency101.pty",
+    "engineeredBy":  "robdoe",
+    "exitReason":  "MANUAL_CTRL_C",
+    "bft":  "9/14",
+    "massKg":  1200,
+    "cdA":  0.61,
+    "rollingDragN":  141.22,
+    "invariant":  "4x13=52 | 0.052x10=0.520",
+    "startUTC":  "2026-12-22T13:49:53.9764778Z",
+    "endUTC":  "2026-12-22T13:50:14.1641288Z",
+    "totalCycles":  70,
+    "finalBftRoot":  "76d45bd90f635dfc0416dd5827f3e1eb43cd2525bd7f7a4bdc271791b5c0aee8",
+    "ledgerFile":  "C:\\bitcoin-erc721\\Matrix-Ledger\\ROBDOENET_BFT_AERO_LOOM_20261222T134953Z.jsonl"
+}

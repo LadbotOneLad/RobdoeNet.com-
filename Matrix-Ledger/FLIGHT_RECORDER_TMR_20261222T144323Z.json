@@ -1,0 +1,17 @@
+﻿{
+    "recorderType":  "ROBDOENET_TMR_FLIGHT_ASSURANCE_BLACKBOX",
+    "assuranceStandard":  "TMR_2OF3_VOTER + DETERMINISTIC_SHA256_CHAIN",
+    "primaryHost":  "RobdoeNet.com",
+    "domainAnchor":  "aiagency101.pty",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-22T14:43:23.7881785Z",
+    "jsonSealsAudited":  25,
+    "sshSignedPairs":  25,
+    "unsignedJsonFiles":  0,
+    "tmrVoterStatus":  "3/3_UNANIMOUS",
+    "blackBoxRootHash":  "216db8c8ec6dc7660e078646a9dc18dbeff14d24218054d584c6af0e289f58f8"
+}

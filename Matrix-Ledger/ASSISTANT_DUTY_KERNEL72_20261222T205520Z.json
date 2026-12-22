@@ -1,0 +1,57 @@
+﻿{
+    "protocol":  "ROBDOENET-AUTONOMOUS-ASSISTANT-DUTY-72",
+    "selfSufficient":  true,
+    "licensorEntity":  "RobdoeNet.com",
+    "xyoLedgerAnchor":  "aiagency101.xyo",
+    "engineeredBy":  "robdoe",
+    "scriptSelfSha256":  "9e95e14661294b66fe870e5b575c413d9cf39f289371230a66ba874a08915656",
+    "timestampUtc":  "2026-12-22T20:55:20.7942732Z",
+    "region":  "AU_NSW_HORNSBY_33.7S_151.1E",
+    "kernels":  {
+                    "k1_thermostat7200":  {
+                                              "microSteps052":  26041,
+                                              "quantum":  6276,
+                                              "trigonalQuartz":  [
+                                                                     -0.04250952,
+                                                                     0.88649733,
+                                                                     -0.84398781
+                                                                 ],
+                                              "slipSec":  8.794273,
+                                              "hash":  "c892fb479f7ac63b17801b68be1e1f555017d6e806712dd658ed5087d972bee7"
+                                          },
+                    "k2_bipolarCelestial":  {
+                                                "lstDeg":  196.361546,
+                                                "crux":  {
+                                                             "Alt":  59.97729,
+                                                             "Ha":  9.71197,
+                                                             "Az":  188.77458
+                                                         },
+                                                "polaris":  {
+                                                                "Alt":  -34.38381,
+                                                                "Ha":  158.40699,
+                                                                "Az":  359.67185
+                                                            },
+                                                "hash":  "c980d009e2bd0fa84cb24b65b760db71beb6d661f6ba7e0704766afa4e224e0b"
+                                            },
+                    "k3_entropolyR1":  {
+                                           "attractor":  "#@+#+:##+#+:##+#+:#@+#+:##+#+:#@+#+:#:+#+@#:+#+##:+#+:#:+#+:#:+#",
+                                           "metaEntropy":  3.851301,
+                                           "hash":  "df179487c68907200864dc0c4821acf21fc177ff29f119c724c775635e01ebb1",
+                                           "cycle":  4
+                                       },
+                    "k4_chon72Channels":  {
+                                              "chakras":  52,
+                                              "merkleRoot":  "4fac7ff7c1549caeb21ed591a5c58d14b4671766b91ae99b1adafbd5d6539fac",
+                                              "elements":  0.04,
+                                              "darkMatter":  0.96,
+                                              "totalChannels":  72,
+                                              "channels":  18,
+                                              "polarityGates":  2
+                                          }
+                },
+    "masterRootSha512":  "edcc2dfa63b3a3f96d6f96bd5b9ccab74c3b348d2b8b1ade35c69b60539dd170bc26ecab938563dfe7c138402fdc8d7688a52e72829f9e7fbf55da427f52d4ae",
+    "masterRootSha256":  "4fac7ff7c1549caeb21ed591a5c58d14b4671766b91ae99b1adafbd5d6539fac",
+    "ecdsaCurve":  "NIST-P384",
+    "ecdsaPublicKey":  "4543533330000000f2c78325de4c3f2299151eab4f00a1bde1432c47aff1fa49de3022fca27330b664f2d8bbcc46a3ec62e04e5415d135452e54a9996f703440f01843489c77702dc94904fbe79ee0c092a49c4be6bd99739f38f03c0c344c9c2d7a8b583a3656ee",
+    "ecdsaSignature":  "c13a9a4794025ec19145526795b3bc64a82c6f00fdfb4592b17bbb6e28e511f48d45d650274d3fa70c044ec8a10e4c6346ee47f8cfdea64bb832daf7d7573c9ea9bd7543e962d4401b12821b9e67c2d613508963f8049bc64f539349f160cf77"
+}
