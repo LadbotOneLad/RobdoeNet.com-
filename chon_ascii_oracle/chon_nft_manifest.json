@@ -1,0 +1,32 @@
+﻿{
+    "name":  "ChoN Dual-Origin Symbol #CHON_SYMBOL_DAG_RobdoeNet.com_20261222T174153Z",
+    "description":  "High-contrast dual-origin Koori/Murri spiral + Julia set ASCII art anchored via Merkle-DAG.",
+    "external_url":  "https://RobdoeNet.com",
+    "attributes":  [
+                       {
+                           "trait_type":  "Alignment",
+                           "value":  "ChoN"
+                       },
+                       {
+                           "trait_type":  "Motif",
+                           "value":  "DualOrigin_KooriMurri_Julia_HighContrast"
+                       },
+                       {
+                           "trait_type":  "Frames",
+                           "value":  4
+                       },
+                       {
+                           "trait_type":  "MerkleRoot",
+                           "value":  "b79a205372b4370f3df900ad02c3edbb0a7e38a7e1cecdf09cdbc8648eeaf821"
+                       },
+                       {
+                           "trait_type":  "PrevRootAnchor",
+                           "value":  "689ec91c2c9150d22802ba84e8ba3582532755929f09073512b3bfe746d5c473"
+                       }
+                   ],
+    "properties":  {
+                       "ledgerFile":  "chon_dag_ledger.jsonl",
+                       "stripFile":  "preview_strip.txt",
+                       "tipNode":  "3099f6d115f9699713917cbbc640886b6749b35c847346af7f7c290bf4e48bdd"
+                   }
+}
