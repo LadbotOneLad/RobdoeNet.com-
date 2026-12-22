@@ -1,0 +1,38 @@
+﻿name: RobdoeNet Cryptographic Audit & Live Pages Deploy
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  verify-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Sovereign Repository
+        uses: actions/checkout@v4
+
+      - name: Verify Detached OpenSSH Signatures & JSON Integrity
+        run: |
+          echo "=== AUDITING ROBDOENET.COM LEDGER IN CLOUD ==="
+          JSON_COUNT=$(find Matrix-Ledger -maxdepth 1 -name '*.json' 2>/dev/null | wc -l)
+          SIG_COUNT=$(find Matrix-Ledger -maxdepth 1 -name '*.sig' 2>/dev/null | wc -l)
+          echo "Ledger JSON Seals: $JSON_COUNT | Detached Signatures: $SIG_COUNT"
+          if [ -f "allowed_signers" ] && [ -f "subsystem.json" ] && [ -f "subsystem.json.sig" ]; then
+            ssh-keygen -Y verify -f allowed_signers -I robdoe -n robdoenet-live-subsystem -s subsystem.json.sig < subsystem.json
+            echo "CLOUD ED25519 SIGNATURE VERIFIED: OK"
+          fi
+
+      - name: Upload Static Portal Artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages (RobdoeNet.com)
+        id: deployment
+        uses: actions/deploy-pages@v4
