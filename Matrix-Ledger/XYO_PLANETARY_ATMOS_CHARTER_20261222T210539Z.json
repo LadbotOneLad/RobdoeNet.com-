@@ -1,0 +1,29 @@
+﻿{
+    "protocol":  "XYO_PLANETARY_ATMOSPHERIC_TRUTH_MESH",
+    "primaryHost":  "RobdoeNet.com",
+    "erc721Domain":  "ERC721.com",
+    "domainAnchor":  "aiagency101.pty",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "attestedUTC":  "2026-12-22T21:05:39.2883862Z",
+    "satelliteConstellation":  [
+                                   "BOM",
+                                   "Himawari",
+                                   "GOES",
+                                   "Meteosat"
+                               ],
+    "linkedTileWitness":  {
+                              "frameMerkleRoot":  "43913e609e2b92d4a10e0a473ac4552255933d0b3fbeb8fd9e37f5a61d8d79c7",
+                              "region":  "AU_NSW_HORNSBY_33.7S_151.1E",
+                              "grid":  "4x4 (16 sub-frames)",
+                              "boundWitnessHash":  "2ef67e42d7ac0c6d6479ec2516741a34fd19f5ca15af68a6e85edf6a30280656"
+                          },
+    "charterDocument":  "C:\\RobDoe\\docs\\XYO_PLANETARY_ATMOSPHERIC_TRUTH_MANIFESTO.md",
+    "manifestoSha256":  "caaaf334197b4c881458096c3f1f9f6068d310c7861233ecd95f806a1767b596",
+    "charterRootSha512":  "6991b9f058d05faef573b81238e88d433b4fc4b060a6feb6dcfa9d7261e68de50c94c7e49a9baa5b50d7081834dbb8cc0b89650256cd93f0cf50403ac514b2a0",
+    "charterRootSha256":  "f5d605ff8c2a0327339cc872b2b20252703f363ead0874ff1591639d4409e2aa"
+}
