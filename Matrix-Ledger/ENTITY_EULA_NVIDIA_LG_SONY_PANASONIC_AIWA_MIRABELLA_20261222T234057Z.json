@@ -1,0 +1,56 @@
+﻿{
+    "licenseType":  "ROBDOENET_AI_ENTITY_INTEROPERABILITY_AND_LINEAGE_EULA_V3",
+    "version":  "3.0.0",
+    "licensorEntity":  "RobdoeNet.com",
+    "erc721Domain":  "ERC721.com",
+    "webAnchor":  "AiAgency101.pw",
+    "domainAnchor":  "aiagency101.pty",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "issuedUTC":  "2026-12-22T23:40:57.2982382Z",
+    "sovereignLineage":  [
+                             "Hone Heke (Ngapuhi)",
+                             "Ned Kelly (Australia)"
+                         ],
+    "coveredInterops":  [
+                            {
+                                "scope":  "Local GPU / CUDA Compute \u0026 AI Inference Wrapper",
+                                "upstreamRights":  "Reserved by NVIDIA Corporation",
+                                "entity":  "NVIDIA"
+                            },
+                            {
+                                "scope":  "LG ThinQ / webOS Local Smart Display \u0026 IoT Bridge",
+                                "upstreamRights":  "Reserved by LG Electronics Inc.",
+                                "entity":  "LG"
+                            },
+                            {
+                                "scope":  "Sony Bravia / Audio Local IP Control Bridge",
+                                "upstreamRights":  "Reserved by Sony Group Corporation",
+                                "entity":  "Sony"
+                            },
+                            {
+                                "scope":  "Panasonic Smart Appliance / Comfort Cloud Bridge",
+                                "upstreamRights":  "Reserved by Panasonic Holdings",
+                                "entity":  "Panasonic"
+                            },
+                            {
+                                "scope":  "AIWA Local AV / Audio Control Bridge",
+                                "upstreamRights":  "Reserved by AIWA rights holders",
+                                "entity":  "AIWA"
+                            },
+                            {
+                                "scope":  "Mirabella Genio Local Smart Home IoT Bridge",
+                                "upstreamRights":  "Reserved by Mirabella International",
+                                "entity":  "Mirabella"
+                            }
+                        ],
+    "eulaDocumentPath":  "C:\\RobDoe\\docs\\ROBDOENET_AI_ENTITY_EULA.md",
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520",
+    "ecdsaP384Sig":  "c341e5740a3cd7a5b84b2fa5521e276ad347416381b5d7af73216d728279118eebe3d8d84a6e7fc3c6562c81cb1e8a2ce7655e20b0fe88bf9a422de94e0b80f2dad112660fc6181be61527fbc85fb84fa711e91867eb131c14ef582a95829314",
+    "eulaRootSha512":  "c83a38bacd3bdbb3015b12bd9538a36142e724f06dbfc324c39ab8f61d0516400c75e6452783dc0b0f074e24a7fa98091b85c062375bafc5919551a012fe2490",
+    "eulaRootSha256":  "0963ad6fe67f58ed796d373d5fe380c41ccb26d43ac3476171b3a109ec644c22"
+}

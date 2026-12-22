@@ -1,0 +1,459 @@
+﻿{
+    "Height":  1,
+    "PrevHash":  "0000000000000000000000000000000000000000000000000000000000000000",
+    "TsUtc":  "2026-12-22T23:52:27.6666214Z",
+    "LicensorEntity":  "ROBDOE PTY TLD",
+    "Host":  "RobdoeNet.com",
+    "WebAnchor":  "AiAgency101.pw",
+    "SelfPath":  "C:\\RobdoeNet.com\\Invoke-RobdoeSovereign101.ps1",
+    "SelfSha256":  "d65e83e7a45335461bc55ca1889d1e087572c84323d9ac6a2d8ff90a85cc833a",
+    "ChromaticFirewall":  {
+                              "version":  "1.6.0",
+                              "entity":  "ROBDOE PTY TLD",
+                              "tldAnchor":  "RobdoeNet.com",
+                              "xyoResolution":  "aiagency101.xyo",
+                              "identityParadigm":  "THE_EMU_AND_THE_KANGAROO",
+                              "movementPolicy":  "NO_RETREAT_FORWARD_ONLY",
+                              "zhaDevices":  2000,
+                              "magneticFieldMicroT":  50,
+                              "tronConsensus":  "8/12 (66.67%)",
+                              "forensicLogPath":  "C:\\Windows\\System32\\LogFiles\\AiAgency101_GlobalEntity.log",
+                              "firewallRoot256":  "6b89ebdfcd6bb78374e010893ba79c41937df8041018b257f930a08ea5bf4883"
+                          },
+    "PiezoSator81":  {
+                         "notaryProtocol":  "PIEZO-QUARTZ-SATOR-81-SYMPATHY",
+                         "cellCount":  81,
+                         "pivotNode":  "N@(4,4)",
+                         "dihedralValid":  false,
+                         "sympathyCoherencePct":  20.36,
+                         "notaryRoot256":  "c22a022328e351c8793b3f442159cdf4db9b91e25df1fa3e7c4779250c44fa77",
+                         "visualMatrix":  "S(.) A(.) T(.) O(@) R(*) A(.) T(.) O(@) S(:)\nA(.) R(+) E(@) P(@) O(@) P(@) E(@) R(*) A(.)\nT(.) E(@) N(@) E(@) T(.) E(@) N(@) E(@) T(.)\nO(@) P(@) E(@) R(*) A(.) R(*) E(@) P(@) O(@)\nR(*) A(.) T(.) O(@) N(%) O(@) T(.) A(.) R(*)\nO(@) P(@) E(@) R(*) A(.) R(#) E(@) P(@) O(@)\nT(.) E(@) N(@) E(@) T(.) E(@) N(@) E(@) T(.)\nA(.) R(+) E(@) P(@) O(@) P(@) E(@) R(#) A(.)\nS(.) A(.) T(.) O(@) R(*) A(.) T(.) O(@) S(:)",
+                         "binaryLattice":  "0001 0001 0001 1001 0110 0001 0001 1001 0010\n0001 0101 1001 1001 1001 1001 1001 0110 0001\n0001 1001 1001 1001 0001 1001 1001 1001 0001\n1001 1001 1001 0110 0001 0110 1001 1001 1001\n0110 0001 0001 1001 1000 1001 0001 0001 0110\n1001 1001 1001 0110 0001 0111 1001 1001 1001\n0001 1001 1001 1001 0001 1001 1001 1001 0001\n0001 0101 1001 1001 1001 1001 1001 0111 0001\n0001 0001 0001 1001 0110 0001 0001 1001 0010"
+                     },
+    "BlockHash":  "f75095202ded6f2ecd0f0e9dfbeb06a4c3c978a2173ab66a3e4b975299dd414b",
+    "StateRoot512":  "6632317cc4fa631c3c09aed239fdfc6e0008274449ab21d93187f216933b66552299227502f94c78e3f2553df30032a67457166b55f56cdb675e988395898d0a",
+    "ForwardOnlyAbsorb":  {
+                              "policy":  "FORWARD_ONLY_ABSORB_ONLY_NEVER_DELETE",
+                              "height":  1,
+                              "timestampUtc":  "2026-12-22T23:52:27.6666214Z",
+                              "licensorEntity":  "ROBDOE PTY TLD",
+                              "tldDomain":  "RobdoeNet.com",
+                              "xyoLedgerAnchor":  "aiagency101.xyo",
+                              "engineeredBy":  "robdoe",
+                              "identityParadigm":  "THE_EMU_AND_THE_KANGAROO",
+                              "firewallRoot256":  "6b89ebdfcd6bb78374e010893ba79c41937df8041018b257f930a08ea5bf4883",
+                              "notarySatorRoot256":  "c22a022328e351c8793b3f442159cdf4db9b91e25df1fa3e7c4779250c44fa77",
+                              "sympathyCoherence":  "20.36%",
+                              "previousHeight":  0,
+                              "previousRoot256":  "0000000000000000000000000000000000000000000000000000000000000000",
+                              "previousRoot512":  "8f6beb3c0792f50c176800332f4468f76b4457b41d2f68e294cb46e53addbf5769a59eddf33e19394e8ab78e374b1bd33a680d26464fcd1174da226af9c8cd6e",
+                              "absorbedFileCount":  300,
+                              "inventoryMerkleRoot":  "a08b7225976d142148cf73a7cb6fc084f250078f8451339fed57a4d20a243348",
+                              "atmosGridRoot256":  "bc77a59e836a859ba8a3198afcbd1212709bdab135cca70520ff24aad15f9862",
+                              "walletRoot256":  "abda9781d511edf5a7cf13686b3dc297e17d63d6240b26a6280e631dbd860e3e",
+                              "rooHash256":  "97bbebfbec36e9ee7a3ad41c5a853bcc48d92d38a25962fd8ac8fbfa36be8fda",
+                              "absorbedRoot512":  "6632317cc4fa631c3c09aed239fdfc6e0008274449ab21d93187f216933b66552299227502f94c78e3f2553df30032a67457166b55f56cdb675e988395898d0a",
+                              "absorbedRoot256":  "f75095202ded6f2ecd0f0e9dfbeb06a4c3c978a2173ab66a3e4b975299dd414b",
+                              "ecdsaCurve":  "NIST-P384",
+                              "ecdsaPublicKey":  "45435333300000009f4740cc502c818aff1ca1e40e5497edf4fa92a23a70300f9f55dfd03456bb90d35ef5045361e95198b2c8157011ef6903db3cad2f50b50b3798e0c3fda3988c36afc7d3360a339675694be194440a2975a416c0000ef143f069622215242669",
+                              "ecdsaSignature":  "33f20faa0f08a7e0d2f646b1eea3778fd87c60edaa70baa437fb60e621b17513ecba415277ef479fff359b47b730bb6dd2236704aacdc27689505aa25311b8d9952df39c4d2bef6cabebccc90b64d8015ce13a294851fcee76e048cf38b8a1e8"
+                          },
+    "MerkleAstVisual":  "[L0:e62a45243efe] ABSORB_BLOCK_1_20261222T235227Z.json ( {\"policy\":\"FORWARD_ONLY_ABSORB_ONLY_NEVER_DELETE\",\"height\":1,\"ti... )\n  [L1:23093f93ad7b] policy ( FORWARD_ONLY_ABSORB_ONLY_NEVER_DELETE )\n  [L1:c6c52b076e6e] height ( 1 )\n  [L1:59a364ed2ca9] timestampUtc ( 2026-12-22T23:52:27.6666214Z )\n  [L1:53028a69c7ec] licensorEntity ( ROBDOE PTY TLD )\n  [L1:68d88845ab01] tldDomain ( RobdoeNet.com )\n  [L1:8784390eef43] xyoLedgerAnchor ( aiagency101.xyo )\n  [L1:cbbf18fc3a78] engineeredBy ( robdoe )\n  [L1:21046b8ed148] identityParadigm ( THE_EMU_AND_THE_KANGAROO )\n  [L1:63c82d6150d9] firewallRoot256 ( 6b89ebdfcd6bb78374e010893ba79c41937df8041018b257f930a08ea5bf4883 )\n  [L1:b16ea126c789] notarySatorRoot256 ( c22a022328e351c8793b3f442159cdf4db9b91e25df1fa3e7c4779250c44fa77 )\n  [L1:5f7cde644639] sympathyCoherence ( 20.36% )\n  [L1:d7ab38890610] previousHeight ( 0 )\n  [L1:69f55f4fe6e5] previousRoot256 ( 0000000000000000000000000000000000000000000000000000000000000000 )\n  [L1:9543e114ad11] previousRoot512 ( 8f6beb3c0792f50c176800332f4468f76b4457b41d2f68e294cb46e53addbf5769a5... )\n  [L1:1d2276a21f8e] absorbedFileCount ( 300 )\n  [L1:db3450a71826] inventoryMerkleRoot ( a08b7225976d142148cf73a7cb6fc084f250078f8451339fed57a4d20a243348 )\n  [L1:f1ab78b349e7] atmosGridRoot256 ( bc77a59e836a859ba8a3198afcbd1212709bdab135cca70520ff24aad15f9862 )\n  [L1:bc7933d735db] walletRoot256 ( abda9781d511edf5a7cf13686b3dc297e17d63d6240b26a6280e631dbd860e3e )\n  [L1:906a44278a26] rooHash256 ( 97bbebfbec36e9ee7a3ad41c5a853bcc48d92d38a25962fd8ac8fbfa36be8fda )\n  [L1:53254921b37f] absorbedRoot512 ( 6632317cc4fa631c3c09aed239fdfc6e0008274449ab21d93187f216933b66552299... )\n  [L1:e8af986b98a7] absorbedRoot256 ( f75095202ded6f2ecd0f0e9dfbeb06a4c3c978a2173ab66a3e4b975299dd414b )\n  [L1:cc2c1acfcb60] ecdsaCurve ( NIST-P384 )\n  [L1:a7a3d12f8275] ecdsaPublicKey ( 45435333300000009f4740cc502c818aff1ca1e40e5497edf4fa92a23a70300f9f55... )\n  [L1:201de5f2a321] ecdsaSignature ( 33f20faa0f08a7e0d2f646b1eea3778fd87c60edaa70baa437fb60e621b17513ecba... )",
+    "AtmosphericTruth":  {
+                             "layer":  "RAW_ATMOSPHERIC_TRUTH_XYO_WITNESS",
+                             "witnessMesh":  "aiagency101.xyo",
+                             "observedUtc":  "2026-12-22T23:52:31Z",
+                             "subFrameCount":  4,
+                             "atmosGridRoot256":  "bc77a59e836a859ba8a3198afcbd1212709bdab135cca70520ff24aad15f9862",
+                             "tiles":  [
+                                           {
+                                               "Agency":  "BOM",
+                                               "Satellite":  "Himawari-9",
+                                               "Band":  "B13-IR10.4",
+                                               "Region":  "AU-NSW-SYD",
+                                               "Source":  "SYD_SYNTH",
+                                               "WitnessNode":  "XYO-SYD-01",
+                                               "ObservedUtc":  "2026-12-22T23:52:31Z",
+                                               "BrightnessK":  294.65,
+                                               "CloudAlbedo":  0.35,
+                                               "SubFrameHash256":  "234bb45ef83e67f01029c516d16de4ccdd5a06b4c065db591d5c6d71078935f1",
+                                               "BoundWitness512":  "24da110074602aa2596d03caaae388486e8765e0f9bb75d3...",
+                                               "Statement":  "AT 2026-12-22T23:52:31Z NODE XYO-SYD-01 (aiagency101.xyo) OBSERVED SUBFRAME 234bb45ef83e67f01029c516d16de4ccdd5a06b4c065db591d5c6d71078935f1 FROM Himawari-9 [B13-IR10.4] OVER AU-NSW-SYD"
+                                           },
+                                           {
+                                               "Agency":  "JMA/BOM",
+                                               "Satellite":  "Himawari-9",
+                                               "Band":  "B03-VIS0.6",
+                                               "Region":  "CORAL-SEA",
+                                               "Source":  "ORBITAL_TILE",
+                                               "WitnessNode":  "XYO-BNE-02",
+                                               "ObservedUtc":  "2026-12-22T23:52:31Z",
+                                               "BrightnessK":  216.4,
+                                               "CloudAlbedo":  0.264,
+                                               "SubFrameHash256":  "bd97025a5d7476588703a55dee073571084a94508a0602e8e91f2afd9fcd9b77",
+                                               "BoundWitness512":  "048150795c2b4886d587d127f6e1c5cb9918e7c4d1258871...",
+                                               "Statement":  "AT 2026-12-22T23:52:31Z NODE XYO-BNE-02 (aiagency101.xyo) OBSERVED SUBFRAME bd97025a5d7476588703a55dee073571084a94508a0602e8e91f2afd9fcd9b77 FROM Himawari-9 [B03-VIS0.6] OVER CORAL-SEA"
+                                           },
+                                           {
+                                               "Agency":  "NOAA",
+                                               "Satellite":  "GOES-18",
+                                               "Band":  "B02-RED0.6",
+                                               "Region":  "PAC-EQUATOR",
+                                               "Source":  "ORBITAL_TILE",
+                                               "WitnessNode":  "XYO-PAC-03",
+                                               "ObservedUtc":  "2026-12-22T23:52:31Z",
+                                               "BrightnessK":  233.7,
+                                               "CloudAlbedo":  0.587,
+                                               "SubFrameHash256":  "b9895694a1255b0bdcb4f6fdbdbdb85c096de7195c5a092630f0035d531842c7",
+                                               "BoundWitness512":  "499b3376bc072082a3e3a808c85c12a286abba9395c54e4f...",
+                                               "Statement":  "AT 2026-12-22T23:52:31Z NODE XYO-PAC-03 (aiagency101.xyo) OBSERVED SUBFRAME b9895694a1255b0bdcb4f6fdbdbdb85c096de7195c5a092630f0035d531842c7 FROM GOES-18 [B02-RED0.6] OVER PAC-EQUATOR"
+                                           },
+                                           {
+                                               "Agency":  "EUMETSAT",
+                                               "Satellite":  "Meteosat-12",
+                                               "Band":  "WV6.2-IR",
+                                               "Region":  "EMEA-PRIME",
+                                               "Source":  "ORBITAL_TILE",
+                                               "WitnessNode":  "XYO-LON-04",
+                                               "ObservedUtc":  "2026-12-22T23:52:31Z",
+                                               "BrightnessK":  258.3,
+                                               "CloudAlbedo":  0.833,
+                                               "SubFrameHash256":  "6dd44e16187d8c0dc52cca6725830b7153614b83116cc4ffa5c274976d0204e4",
+                                               "BoundWitness512":  "3e7f487f232fd42e90a653a7021b0ddd370866b424b8c1d4...",
+                                               "Statement":  "AT 2026-12-22T23:52:31Z NODE XYO-LON-04 (aiagency101.xyo) OBSERVED SUBFRAME 6dd44e16187d8c0dc52cca6725830b7153614b83116cc4ffa5c274976d0204e4 FROM Meteosat-12 [WV6.2-IR] OVER EMEA-PRIME"
+                                           }
+                                       ]
+                         },
+    "BTreeIndex":  {
+                       "order":  3,
+                       "minDegree":  2,
+                       "totalKeys":  21,
+                       "treeDepth":  3,
+                       "bTreeRoot256":  "b77028e8e3d4abf82ed8c1959995cf6751cabaf53f5fbfd0311563abcf05879c",
+                       "visual":  "[L0:NODE] ( #3[84ae25] | #7[3e47cd] )\n  [L1:NODE] ( #1[f75095] )\n    [L2:LEAF] ( #0[18cbb5] )\n    [L2:LEAF] ( #2[4b38e8] )\n  [L1:NODE] ( #5[6fed61] )\n    [L2:LEAF] ( #4[574a89] )\n    [L2:LEAF] ( #6[67da9b] )\n  [L1:NODE] ( #9[912a5c] )\n    [L2:LEAF] ( #8[37acdf] )\n    [L2:LEAF] ( #10[c981c3] | #11[288fb7] | #12[880fdb] )"
+                   },
+    "DomainMinting":  {
+                          "resolvesTo":  "aiagency101.xyo",
+                          "autoMintDns":  true,
+                          "walletRoot256":  "abda9781d511edf5a7cf13686b3dc297e17d63d6240b26a6280e631dbd860e3e",
+                          "rpcHeads":  [
+                                           {
+                                               "Network":  "Local-31334",
+                                               "Url":  "http://127.0.0.1:31334",
+                                               "Symbol":  "ETH",
+                                               "Online":  true,
+                                               "BlockNumber":  7
+                                           },
+                                           {
+                                               "Network":  "Local-31337",
+                                               "Url":  "http://127.0.0.1:31337",
+                                               "Symbol":  "ETH",
+                                               "Online":  true,
+                                               "BlockNumber":  55
+                                           },
+                                           {
+                                               "Network":  "Eth-Mainnet",
+                                               "Url":  "https://publicnode.com",
+                                               "Symbol":  "ETH",
+                                               "Online":  false,
+                                               "BlockNumber":  null
+                                           },
+                                           {
+                                               "Network":  "Polygon-PoS",
+                                               "Url":  "https://polygon-rpc.com",
+                                               "Symbol":  "POL",
+                                               "Online":  false,
+                                               "BlockNumber":  null
+                                           }
+                                       ],
+                          "wallets":  [
+                                          {
+                                              "Address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                              "Type":  "Self-custody wallet",
+                                              "Role":  "Primary Sovereign",
+                                              "Networks":  [
+                                                               {
+                                                                   "Network":  "Local-31334",
+                                                                   "Symbol":  "ETH",
+                                                                   "Balance":  500,
+                                                                   "Nonce":  0,
+                                                                   "Status":  "LIVE"
+                                                               },
+                                                               {
+                                                                   "Network":  "Local-31337",
+                                                                   "Symbol":  "ETH",
+                                                                   "Balance":  1000001,
+                                                                   "Nonce":  0,
+                                                                   "Status":  "LIVE"
+                                                               },
+                                                               {
+                                                                   "Network":  "Eth-Mainnet",
+                                                                   "Symbol":  "ETH",
+                                                                   "Balance":  null,
+                                                                   "Nonce":  null,
+                                                                   "Status":  "OFFLINE"
+                                                               },
+                                                               {
+                                                                   "Network":  "Polygon-PoS",
+                                                                   "Symbol":  "POL",
+                                                                   "Balance":  null,
+                                                                   "Nonce":  null,
+                                                                   "Status":  "OFFLINE"
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "Address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                                              "Type":  "Self-custody wallet",
+                                              "Role":  "Secondary Vault",
+                                              "Networks":  [
+                                                               {
+                                                                   "Network":  "Local-31334",
+                                                                   "Symbol":  "ETH",
+                                                                   "Balance":  0,
+                                                                   "Nonce":  0,
+                                                                   "Status":  "LIVE"
+                                                               },
+                                                               {
+                                                                   "Network":  "Local-31337",
+                                                                   "Symbol":  "ETH",
+                                                                   "Balance":  1000001,
+                                                                   "Nonce":  0,
+                                                                   "Status":  "LIVE"
+                                                               },
+                                                               {
+                                                                   "Network":  "Eth-Mainnet",
+                                                                   "Symbol":  "ETH",
+                                                                   "Balance":  null,
+                                                                   "Nonce":  null,
+                                                                   "Status":  "OFFLINE"
+                                                               },
+                                                               {
+                                                                   "Network":  "Polygon-PoS",
+                                                                   "Symbol":  "POL",
+                                                                   "Balance":  null,
+                                                                   "Nonce":  null,
+                                                                   "Status":  "OFFLINE"
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "Address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                                              "Type":  "Custody Lite Wallet",
+                                              "Role":  "Operational Bridge",
+                                              "Networks":  [
+                                                               {
+                                                                   "Network":  "Local-31334",
+                                                                   "Symbol":  "ETH",
+                                                                   "Balance":  0,
+                                                                   "Nonce":  0,
+                                                                   "Status":  "LIVE"
+                                                               },
+                                                               {
+                                                                   "Network":  "Local-31337",
+                                                                   "Symbol":  "ETH",
+                                                                   "Balance":  1000001,
+                                                                   "Nonce":  0,
+                                                                   "Status":  "LIVE"
+                                                               },
+                                                               {
+                                                                   "Network":  "Eth-Mainnet",
+                                                                   "Symbol":  "ETH",
+                                                                   "Balance":  null,
+                                                                   "Nonce":  null,
+                                                                   "Status":  "OFFLINE"
+                                                               },
+                                                               {
+                                                                   "Network":  "Polygon-PoS",
+                                                                   "Symbol":  "POL",
+                                                                   "Balance":  null,
+                                                                   "Nonce":  null,
+                                                                   "Status":  "OFFLINE"
+                                                               }
+                                                           ]
+                                          }
+                                      ]
+                      },
+    "Yin":  0.2201,
+    "Yang":  0.7799,
+    "XyoTelemetry":  {
+                         "satSource":  "EPHEMERIS_FALLBACK",
+                         "swpcSource":  "NOAA_FALLBACK",
+                         "sat":  {
+                                     "lon":  150,
+                                     "alt":  418.5,
+                                     "lat":  50.50629,
+                                     "vel":  27580
+                                 },
+                         "kp":  2.33
+                     },
+    "Entropoly":  {
+                      "Attractor":  "#@+#+:#++#+:#:+#+:#++#+:#:+#+:#:+#+:##+#+##:+#+:##+#+:#:+#+:#:+#",
+                      "MetaEntropy":  3.761265,
+                      "Hash":  "07465c906a96d5b6ffa8d8895301f10c7949922905c3c41395395bdbf0476195",
+                      "Cycle":  4
+                  },
+    "Strobe1935":  {
+                       "protocol":  "PHICS-STROBE-1935",
+                       "root256":  "7c0d2c295aab7ef4c22daa89b5d842ab2d1882eb74792fffab33d4f174e320e9",
+                       "finalRoot512":  "c6740a8191bb53992ed9091489874c2dd8775dd9d34465334e7c1dca246d762ab6d8ec8f328293308a5ad3ce3ca77bd2164b8fa694769da8873c503b42ca0701",
+                       "ecdsaP384Valid":  true,
+                       "pulses":  [
+                                      {
+                                          "Pulse":  1,
+                                          "TimeSec":  0.0625,
+                                          "PositionX":  0.26524086,
+                                          "VelocityV":  -0.43381449,
+                                          "StrobeRad":  -0.48000052,
+                                          "Hamiltonian":  0.04471043,
+                                          "FoldDigest":  "2eeceea611913fa38fbdb7fa"
+                                      },
+                                      {
+                                          "Pulse":  2,
+                                          "TimeSec":  0.125,
+                                          "PositionX":  0.22793437,
+                                          "VelocityV":  -0.59690374,
+                                          "StrobeRad":  -0.69488079,
+                                          "Hamiltonian":  0.04402711,
+                                          "FoldDigest":  "1181cf9a4eec02d8edc2d8f3"
+                                      },
+                                      {
+                                          "Pulse":  3,
+                                          "TimeSec":  0.1875,
+                                          "PositionX":  0.18188542,
+                                          "VelocityV":  -0.73678324,
+                                          "StrobeRad":  -0.91114472,
+                                          "Hamiltonian":  0.04404223,
+                                          "FoldDigest":  "0daef8e26b14479503d0e6fe"
+                                      },
+                                      {
+                                          "Pulse":  4,
+                                          "TimeSec":  0.25,
+                                          "PositionX":  0.1288799,
+                                          "VelocityV":  -0.84808826,
+                                          "StrobeRad":  -1.12538124,
+                                          "Hamiltonian":  0.04474283,
+                                          "FoldDigest":  "175865423971ba95e5652787"
+                                      },
+                                      {
+                                          "Pulse":  5,
+                                          "TimeSec":  0.3125,
+                                          "PositionX":  0.07096977,
+                                          "VelocityV":  -0.92656221,
+                                          "StrobeRad":  -1.33465632,
+                                          "Hamiltonian":  0.04601136,
+                                          "FoldDigest":  "8f303ea9733b9d6871e7fc81"
+                                      },
+                                      {
+                                          "Pulse":  6,
+                                          "TimeSec":  0.375,
+                                          "PositionX":  0.01039356,
+                                          "VelocityV":  -0.96921937,
+                                          "StrobeRad":  -1.53711977,
+                                          "Hamiltonian":  0.04764387,
+                                          "FoldDigest":  "35fdfe46bb3966a26a82bde1"
+                                      },
+                                      {
+                                          "Pulse":  7,
+                                          "TimeSec":  0.4375,
+                                          "PositionX":  -0.0505101,
+                                          "VelocityV":  -0.97445849,
+                                          "StrobeRad":  -1.73222081,
+                                          "Hamiltonian":  0.04938138,
+                                          "FoldDigest":  "4a92681274ef1a1612e1030d"
+                                      },
+                                      {
+                                          "Pulse":  8,
+                                          "TimeSec":  0.5,
+                                          "PositionX":  -0.10939278,
+                                          "VelocityV":  -0.94212283,
+                                          "StrobeRad":  -1.92057701,
+                                          "Hamiltonian":  0.0509495,
+                                          "FoldDigest":  "e6a16ef8f3e4fb9b14433790"
+                                      },
+                                      {
+                                          "Pulse":  9,
+                                          "TimeSec":  0.5625,
+                                          "PositionX":  -0.16398681,
+                                          "VelocityV":  -0.87350449,
+                                          "StrobeRad":  -2.10367086,
+                                          "Hamiltonian":  0.05210038,
+                                          "FoldDigest":  "2aaae55bf87306417249d772"
+                                      },
+                                      {
+                                          "Pulse":  10,
+                                          "TimeSec":  0.625,
+                                          "PositionX":  -0.21219261,
+                                          "VelocityV":  -0.77129279,
+                                          "StrobeRad":  -2.28352975,
+                                          "Hamiltonian":  0.05265046,
+                                          "FoldDigest":  "89f8273b99ab7604402a822d"
+                                      },
+                                      {
+                                          "Pulse":  11,
+                                          "TimeSec":  0.6875,
+                                          "PositionX":  -0.25215942,
+                                          "VelocityV":  -0.63946894,
+                                          "StrobeRad":  -2.46246196,
+                                          "Hamiltonian":  0.05250834,
+                                          "FoldDigest":  "08083f763d293f774da5a3f5"
+                                      },
+                                      {
+                                          "Pulse":  12,
+                                          "TimeSec":  0.75,
+                                          "PositionX":  -0.28235635,
+                                          "VelocityV":  -0.48315097,
+                                          "StrobeRad":  -2.64284888,
+                                          "Hamiltonian":  0.0516885,
+                                          "FoldDigest":  "3d4217c6b586c993a3e4d114"
+                                      },
+                                      {
+                                          "Pulse":  13,
+                                          "TimeSec":  0.8125,
+                                          "PositionX":  -0.30163104,
+                                          "VelocityV":  -0.30839507,
+                                          "StrobeRad":  -2.82695567,
+                                          "Hamiltonian":  0.05030885,
+                                          "FoldDigest":  "5abd5f6c826e1e417416bd5c"
+                                      },
+                                      {
+                                          "Pulse":  14,
+                                          "TimeSec":  0.875,
+                                          "PositionX":  -0.3092536,
+                                          "VelocityV":  -0.12196091,
+                                          "StrobeRad":  -3.01671343,
+                                          "Hamiltonian":  0.04857244,
+                                          "FoldDigest":  "cdb3c29e54a5a190536f6cad"
+                                      },
+                                      {
+                                          "Pulse":  15,
+                                          "TimeSec":  0.9375,
+                                          "PositionX":  -0.30494424,
+                                          "VelocityV":  0.06894975,
+                                          "StrobeRad":  3.06974473,
+                                          "Hamiltonian":  0.04673634,
+                                          "FoldDigest":  "63c86a47e4e93d1f4001990e"
+                                      },
+                                      {
+                                          "Pulse":  16,
+                                          "TimeSec":  1,
+                                          "PositionX":  -0.28888353,
+                                          "VelocityV":  0.2569713,
+                                          "StrobeRad":  2.86566813,
+                                          "Hamiltonian":  0.04507218,
+                                          "FoldDigest":  "c6740a8191bb53992ed90914"
+                                      }
+                                  ],
+                       "wheel":  "                            |                           \n                            |                           \n                            |                           \n                            |                           \n                            |                           \n                            |                           \n    @                       |                           \n   F                        |                           \n----------------------------+---------------------------\n   E                        |                           \n   D                        |                           \n                            |                    1      \n     C                      |                 2         \n       B                    |             3             \n          A                 |         4                 \n              9    8   7    6    5                      \n                            |                           "
+                   },
+    "RooHashLoom":  {
+                        "rooHash256":  "97bbebfbec36e9ee7a3ad41c5a853bcc48d92d38a25962fd8ac8fbfa36be8fda",
+                        "warpResidue":  "1495433319",
+                        "weftResidue":  "700276831",
+                        "threadDensity":  50,
+                        "dimensions":  "48x16",
+                        "tapestry":  "=+:::-+*#%-+##@*-=-=-:=###-+%%*-=..:=*%@@-=++*=.\n*##%-#+..===*-#++#-+===#:-=:+:*===+.*=.:==-+.+-=\n+-%*%:+:%***%#-:=+*-  -:+-:*%%#+:#+*:+-@%##%*:.:\n%+==##+*==.-.=*=#*.+.*:-#*%+=*=%+:.==:=-=.=:+#=#\n+#@@*-#+-*=:*-#+:%%%##-**#=:=#++*##=.*+-%*+@+#=.\n:#%%@#@--*-:*+=-*-=+%-::=.=-#=#=@%%#+#::*--%#+=*\n#%*+-%+:-:--=#-#-:+++**.=++++-=%%+=.*=.-:=+*%-*.\n-++=-:#+-:##.+=*=-.::==#:+..*:.-**+-:#=:.**.+*%*\n--#:*.+.:++#++-*:=#=%%#@=#:.=#%==%-#.+..==#=+=#=\n+#+:++=:=##-:*+. +-%-%%::=*.-*==*+-##*-=+=..##=-\n:-*=*=-*=*@-=:=*-##:-++-###+++. -#*%*=*-=%-=:=*-\n-%:=*+++#**#*++:+*+ -#==@#+-=::.*.=###*%+=+==+:*\n*#=:::=%##===#**=: +*+@:++*#%**-=-:++*%##==-+---\n+*+::.:=+=.:++=-#:.#*-++:*%=%-=-+=::.:+#*:.--:-#\n%-=---#:-=::-*#**#=*::.==##:--*#.:.--%-=*=--++=*\n#*=+-+**.-=-%#+*#==:*.#*:.::*#*+=-+:-=*-**:##*++"
+                    },
+    "Art":  "----::--------:. ..:::.::::::::::::----::::::::--::.::..  \n::--===----:...::----=--::::::. .. ..::--::----:::........\n:------:. .::--------::....:++*+-----::....:::::::...:..  \n-==-:.. .::--=--:--::...::++++++=-=#+++=-::..::--:..::... \n----:...:----::::..:--+#****++++***+===++==+*+++++-:......\n--::.....::=++-+=:-------=+++=++=+###*=+*=+++==+++==+++:..\n---:.....:===++++**++++==++*+=+*#*=***+==++====+++==+*-:..\n***=+++++***+=+****++*#*=**+*++======++++==+++++-.::::::::\n:-----+++***++=+*###*==+==+===+=------:-+======:::.::::...\n::::::::+*=-=-:.:-=+*+++==++*****++-::......::.:::.::::.. \n .::--:::-==--::...:::-:.+***=-::::::::::..:::::..........\n:.....::..:::--:::::.. ...:++---:::::::....  .....  ....  \n-::. ....:..:::...:......    ....  ...  .. .  ..... ......\n----::. .::::..... .......:::::.....::::::.::::..   ...:::",
+    "GitTag":  "PHICS_STROBE_1935_RobdoeNet.com_20261222T235227Z"
+}
