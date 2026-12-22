@@ -1,0 +1,23 @@
+﻿{
+    "rollupType":  "ROBDOENET_UNIFIED_MERKLE_DAG_PLUS_ORDER4_BTREE",
+    "primaryHost":  "RobdoeNet.com",
+    "erc721Domain":  "ERC721.com",
+    "domainAnchor":  "aiagency101.pty",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-22T22:28:57.8878362Z",
+    "nodesFolded":  113,
+    "bTreeBranching":  4,
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520",
+    "roots":  {
+                  "PrevMasterRoot":  "0fafabc37188fa23bcf3d3ca3b3ea28cc55c11723a74818606fde180779dadd7",
+                  "DagRoot":  "c3843cbd6586853d17d076b1136f5a3c428c1a2d7f0a0319d1d7b2c13906584a",
+                  "BTreeRoot":  "58c3ffd9dbf723e29ca33854b16fb15a094610b39d507a2530e02b700df3ac3d",
+                  "StateRoot512":  "22e33b42e53cdd16b1a4b6bd700845986313a7c29be8470c0eb10217d86811ea5e1109adb4d5c9366a2b0d2eab619730a5603747c9961f6704bdd3872cd2dd04",
+                  "MasterRoot":  "4604caee6a5a9eae4822adddf49913920f2c6816444f954094e710ff8a4503ee"
+              }
+}

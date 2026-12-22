@@ -1,0 +1,45 @@
+﻿{
+    "policy":  "FORWARD_ONLY_ABSORB_ONLY_NEVER_DELETE",
+    "protocol":  "MARKOV-CHAIN-3X3-STOCHASTIC-LEDGER-SEAL",
+    "height":  11,
+    "timestampUtc":  "2026-12-22T22:30:18.6756344Z",
+    "licensorEntity":  "RobdoeNet.com",
+    "xyoLedgerAnchor":  "aiagency101.xyo",
+    "engineeredBy":  "robdoe",
+    "previousHeight":  10,
+    "previousRoot256":  "82d0448b900448f5739a8f2fb7d8a9324d062c8ffa001bc97b007ad5310c2bec",
+    "observedBlocks":  10,
+    "currentState":  "S2_ABSORB_SEAL",
+    "transitionMatrixP":  {
+                              "S1_POW_MINED":  [
+                                                   0.142857,
+                                                   0.142857,
+                                                   0.714286
+                                               ],
+                              "S2_ABSORB_SEAL":  [
+                                                     0.142857,
+                                                     0.571429,
+                                                     0.285714
+                                                 ],
+                              "S0_GENESIS":  [
+                                                 0.25,
+                                                 0.5,
+                                                 0.25
+                                             ]
+                          },
+    "nextStepProbs":  {
+                          "S0":  0.142857,
+                          "S1":  0.571429,
+                          "S2":  0.285714
+                      },
+    "steadyStateDist":  {
+                            "S0":  0.16,
+                            "S1":  0.392202,
+                            "S2":  0.447799
+                        },
+    "absorbedRoot512":  "d1a9b134ab723806d7f72eb3a341aa7fda682016c89cd8c02379162515a0caeda2707b04abf2ae618eb365d39c57f7d18fd817ea2f1b708951081d6f598c43f0",
+    "absorbedRoot256":  "248a29a9b6ad211e3667c173c518c6f313b34824703c98bd943a1922fd37a7cd",
+    "ecdsaCurve":  "NIST-P384",
+    "ecdsaPublicKey":  "454353333000000061a602d9ce54b2b160f41ae3717c253dd1036c63dc1ef274b5028742bbfaf2210063d299001caa50701be9a4bc9b648e932dedf242846e34fc99aef6458d5ff4bcdc8fdccc2af14304d2a0f720858fe25884da0da54451493f7a4b06eaf0d849",
+    "ecdsaSignature":  "6ab4249b803e761719563ef0fa094944762ae266359cb50690f35f5626fb4e1746122d501d7b02fad94c6b2bdcb983dcb43de72e530d6f6b534861f67f90778d16e0b65f0c0fdff037d93dda9dd8e31e23744f6f515a3f763578d8ca0291694f"
+}

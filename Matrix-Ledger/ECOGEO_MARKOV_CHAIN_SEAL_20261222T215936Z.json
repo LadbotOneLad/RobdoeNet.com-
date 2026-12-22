@@ -1,0 +1,37 @@
+﻿{
+    "protocol":  "ROBDOENET_ECOGEO_MARKOV_CHAIN_V1",
+    "primaryHost":  "RobdoeNet.com",
+    "erc721Domain":  "ERC721.com",
+    "domainAnchor":  "aiagency101.pty",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-22T21:59:36.3180234Z",
+    "anchoredAbsorptionRoot":  "82d0448b900448f5739a8f2fb7d8a9324d062c8ffa001bc97b007ad5310c2bec",
+    "telemetrySource":  "LIVE_BOM_94767",
+    "atmosphericInputs":  {
+                              "windKmh":  17,
+                              "qnhHpa":  1008.3,
+                              "tempC":  29.2
+                          },
+    "stepsEvaluated":  247,
+    "terminalState":  "WATER",
+    "empiricalCounts":  {
+                            "EARTH":  59,
+                            "WATER":  71,
+                            "FIRE":  47,
+                            "WIND":  70
+                        },
+    "stationaryDistribution":  {
+                                   "FIRE":  0.237872,
+                                   "EARTH":  0.231466,
+                                   "WIND":  0.23841,
+                                   "WATER":  0.292252
+                               },
+    "ecdsaP384Sig":  "fa703ea94549da8fb1a438b06be7040ec3a102d33c2a9d0dacb8e547e503fb565b4b2eea309088af83f5b7aefb5328910aa5b47a3e3a9d115a6e2147e0a7eca4b9f09e288ba069119c2a503b42ceffff128c31ecdd04a6a809fae7ddb79b20d7",
+    "markovRootSha512":  "0627b92537737ee0176b5fe2c443ea9164f47214253db90f6381cdc20033780e1145f7589180b17cbdf3f2c878e1fb167dffcc5485345a3a0880fb45d16e31e3",
+    "markovRootSha256":  "2175d24f7ed430bb49778793d5d8ecc278a597215a6ad1fba518e478c293fae5"
+}
