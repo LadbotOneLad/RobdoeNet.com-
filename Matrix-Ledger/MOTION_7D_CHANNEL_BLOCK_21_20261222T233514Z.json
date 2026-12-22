@@ -1,0 +1,60 @@
+﻿{
+    "policy":  "FORWARD_ONLY_ABSORB_ONLY_NEVER_DELETE",
+    "protocol":  "7D-MOTION-SENSOR-CHANNEL-VECTOR",
+    "height":  21,
+    "timestampUtc":  "2026-12-22T23:35:14.3033867Z",
+    "previousHeight":  20,
+    "previousRoot256":  "a6a7a473de085652d0385a8aca5868aadb79302509604c48aacaef380848f71a",
+    "vector7D":  {
+                     "ax":  0.02,
+                     "pitch":  0.409751,
+                     "az":  0.298206,
+                     "roll":  1,
+                     "ay":  0.365499,
+                     "norm":  1.558094,
+                     "yaw":  0.191949,
+                     "alt7D":  180.00104
+                 },
+    "channels":  [
+                     {
+                         "Dim":  "D1_AX_LINEAR",
+                         "Channel":  "CPU_LOAD_GRADIENT",
+                         "Value":  0.02
+                     },
+                     {
+                         "Dim":  "D2_AY_LINEAR",
+                         "Channel":  "MEM_PRESSURE_RATIO",
+                         "Value":  0.365499
+                     },
+                     {
+                         "Dim":  "D3_AZ_LINEAR",
+                         "Channel":  "UPTIME_SOLAR_PHASE",
+                         "Value":  0.298206
+                     },
+                     {
+                         "Dim":  "D4_GX_ROLL",
+                         "Channel":  "CLOCK_RATIO_MHZ",
+                         "Value":  1
+                     },
+                     {
+                         "Dim":  "D5_GY_PITCH",
+                         "Channel":  "QPC_MICRO_TICK",
+                         "Value":  0.409751
+                     },
+                     {
+                         "Dim":  "D6_GZ_YAW",
+                         "Channel":  "QUANTUM_7200_SLIP",
+                         "Value":  0.191949
+                     },
+                     {
+                         "Dim":  "D7_H7_SCALAR",
+                         "Channel":  "HORNSBY_ALT_180M",
+                         "Value":  180.00104
+                     }
+                 ],
+    "absorbedRoot512":  "2cfb0f24223b4df23677ab26db2e652a5d63972bba4cd7aa4ac4d544b0f3e4890bb31b5f3a2ae11f301fcecce99325a29c55b7323229e598d917d3cf0b54905a",
+    "absorbedRoot256":  "50ae4160f290e7f7125deaf78b7409a4f6b3438bd0c57c2d4d28a0bd51a4432c",
+    "ecdsaCurve":  "NIST-P384",
+    "ecdsaPublicKey":  "4543533330000000eed240ef79b21d5f9d7f54b3a82f9f4a4fa2c9cf88579913ae2bba24ef49b5bd450b6765abb53865e49d9849c21fe72a8e81cb6ad6778e192e84ac0b742d29c4ee216c7dbedbf326c2e12f96aca262728f165967f4619355f5f2a621ac2d4c69",
+    "ecdsaSignature":  "3a07df72ef2050f7fcd6ba8b6ffaa5291e4dda166caca71645b52cf86709a0aab1ddbba259bbe6fc8caee3173569ed3d6cb1ad0e16d1c4a70ae35f28d14771b5e84bd4d89944202267a81cfc7aaedb2132114e238d58687e01816dfa015c0e29"
+}
