@@ -1,0 +1,68 @@
+﻿{
+    "policy":  "FORWARD_ONLY_ABSORB_ONLY_NEVER_DELETE",
+    "timestampUtc":  "2026-12-23T01:37:44.789Z",
+    "licensorEntity":  "ROBDOE PTY TLD",
+    "primaryHost":  "RobdoeNet.com",
+    "xyoResolution":  "aiagency101.xyo",
+    "sourceArtifact":  "C:\\RobclawD\\UNIFIED_LOOM_ORACLE_SEAL.json",
+    "artifactFileSha256":  "5e7e1ee2433f7ec6b76553ed8072e6d9bddd246696f310ec3a043b9c7df1ba61",
+    "unifiedOracleRoot":  "0xad48cfb28783ee31594b2572e03ece9f3683184b18772d5699e773df052d0356",
+    "bridgeAnchor256":  "7cf5a38f69a0275f41d221c5a4015e828127b92e8f98821297ca553d99b7483a",
+    "oraclePayload":  {
+                          "entity":  "ROBDOE PTY TLD",
+                          "domain":  "Robdoenet.com",
+                          "jurisdiction":  "Bayside Council, Sydney NSW, Australia (UTC+11:00)",
+                          "timestamp":  "2026-12-23T12:35:10.174+11:00",
+                          "energy_state":  "WANTED_ENERGY_UNIFIED_ORACLE",
+                          "warp_energy_root":  "0x7ac954060c5922ab8bb2cdb35aa514690d8078504c7171f4c7a214d9c2966f33",
+                          "weft_witness_root":  "0xdec4239c7fb890d5ad3fea00adcaa072c8d7b692e9bd0416f21d7c686d7a7f09",
+                          "unified_oracle_root":  "0xdee2612f1fdaf086f1ac32cde657d8e7260e2b95346af3fa8ceeacf1f76a4884",
+                          "linguistic_weave":  [
+                                                   {
+                                                       "Language":  "MAORI",
+                                                       "Axiom":  "Rangatiratanga // Pou Kara Flagpole Defense",
+                                                       "Hash":  "0xec2f322ff6131f321a635e112e257dd209b34503a75df51f091650f5ac3ea52b"
+                                                   },
+                                                   {
+                                                       "Language":  "RUSSIAN",
+                                                       "Axiom":  "Suverenitet // Potok Energii Zablokirovan",
+                                                       "Hash":  "0x41fb5cb84bc861d433be75ddfe2b13037413221b0dcf771b6b6d27b5ff6d5844"
+                                                   },
+                                                   {
+                                                       "Language":  "HEBREW",
+                                                       "Axiom":  "Hotam Emet vYosher // Konsensus 83.34%",
+                                                       "Hash":  "0x5f256830bfdb514308856f497b13697de65216c7924383f84d4bbed36e8245e0"
+                                                   },
+                                                   {
+                                                       "Language":  "JAPANESE",
+                                                       "Axiom":  "Fubaku Zettai Shinri // Zero-Energy Kernel",
+                                                       "Hash":  "0x5705e424cccd0b6705747ba3c8c9ff09be5108d6e54163b088a53cbff28cbd33"
+                                                   },
+                                                   {
+                                                       "Language":  "LATIN",
+                                                       "Axiom":  "Lex Naturalis // Nexum Magneticum In Perpetuum",
+                                                       "Hash":  "0x441e9f15d66f95eaa2e8485896d2a3c879f366333b1fbe4795855406bd3d4d61"
+                                                   },
+                                                   {
+                                                       "Language":  "PERSIAN",
+                                                       "Axiom":  "Farman Abadi // Shabakeh Meghnatisi",
+                                                       "Hash":  "0xc6dfd0b3dae4840eb45e5aa708498e795853d3d56c7214778ee957a7333c6023"
+                                                   },
+                                                   {
+                                                       "Language":  "SHONA",
+                                                       "Axiom":  "Simba Guru // Ungano weMagetsi",
+                                                       "Hash":  "0x2dbd9a3ef331d63150393f151779e26cd07dd4acf15ea47e3bee9f4d0fbbd8a1"
+                                                   },
+                                                   {
+                                                       "Language":  "ABORIGINAL",
+                                                       "Axiom":  "Yuludurra Ngurra // Ancestral Ground Truth",
+                                                       "Hash":  "0x2a8552758e443d739b192761f5616df3320453dec19b3a167326ca5f51fd7405"
+                                                   },
+                                                   {
+                                                       "Language":  "ARABIC",
+                                                       "Axiom":  "Al-Nizam Al-Mutlaq // Ijma Siyadi",
+                                                       "Hash":  "0x97f9924436003aabca1a3ed2ff7b61a57ffc8f2ff002610dfcc61c15fdb95c68"
+                                                   }
+                                               ]
+                      }
+}
