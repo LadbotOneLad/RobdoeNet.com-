@@ -1,0 +1,79 @@
+﻿{
+    "policy":  "FORWARD_ONLY_ABSORB_ONLY_NEVER_DELETE",
+    "timestampUtc":  "2026-12-23T02:37:35.540Z",
+    "licensorEntity":  "ROBDOE PTY TLD",
+    "primaryHost":  "RobdoeNet.com",
+    "identityAnchor":  "robdoe.win (RobdoeNet.com / ERC721.com 1 of 1)",
+    "xyoResolution":  "aiagency101.xyo (aiagency101.pty)",
+    "genesisRootPrefix":  "3a0c784d04662527232defa2",
+    "piezoQuartzHz":  32768,
+    "piezoPhaseDeg":  164.6094,
+    "diamondMatrixRoot":  "0xd73f80d71cdaf88d2991e8e3c59375af9edfa68de23317ae5eae611ebf5138b9",
+    "bioelectricRoot":  "0xc7aafc81c16384ba5429c50a661555304ac735972b776ec2e2825e68c22eaee9",
+    "sourceCrystalProof":  "C:\\RobclawD\\robdoenet_chain\\archive\\JULES_NOTARY_CRYSTAL_PROOF_20261223_131829.json",
+    "artifactFileSha256":  "5662a06d4ae4962c62183e6fbc408e5b140f4b9a6ef77c2fcde36389a01654ae",
+    "crystalBridge256":  "12772e65134ef4d39213b2cd126f3de1508e82f3ccc4cc66209bf9eeed27eea7",
+    "controlWallets":  [
+                           "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                           "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                           "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c"
+                       ],
+    "julesNotaryPayload":  {
+                               "NotaryAuthority":  "JULES_NOTARY_V1 (ROBDOENET.COM)",
+                               "Verified":  true,
+                               "Timestamp_UTC":  "2026-12-23T02:18:29Z",
+                               "PiezoQuartz_Hz":  32768,
+                               "Quartz_Phase_Deg":  164.6094,
+                               "Diamond_Anchor":  "D-00",
+                               "Diamond_Lattice":  "25 Nodes (5x5 Matrix: D-01..D-25)",
+                               "Crystalline_Root":  "0xd73f80d71cdaf88d2991e8e3c59375af9edfa68de23317ae5eae611ebf5138b9",
+                               "Bioelectric_Root":  "0xc7aafc81c16384ba5429c50a661555304ac735972b776ec2e2825e68c22eaee9",
+                               "Bioelectric_Bands":  [
+                                                         {
+                                                             "Band":  "DELTA_REGEN",
+                                                             "Frequency_Hz":  2,
+                                                             "AngularVel_Rad":  12.5664,
+                                                             "RotPhase_Deg":  261.58,
+                                                             "CycleLeafHash":  "48f8148aa308da70d03f23528faf824b2e069e31b3d80e91b984c523dbf91601"
+                                                         },
+                                                         {
+                                                             "Band":  "THETA_DEEP",
+                                                             "Frequency_Hz":  6,
+                                                             "AngularVel_Rad":  37.6991,
+                                                             "RotPhase_Deg":  64.75,
+                                                             "CycleLeafHash":  "ee132901cfa8037cbdd60a23e637afac156b0725bfa8ed7e3ffe26cee8841f9c"
+                                                         },
+                                                         {
+                                                             "Band":  "SCHUMANN_EARTH",
+                                                             "Frequency_Hz":  7.83,
+                                                             "AngularVel_Rad":  49.1973,
+                                                             "RotPhase_Deg":  82.7,
+                                                             "CycleLeafHash":  "273185a7fc660ee8b3eecc92adb15ef7793a220d363b0c848757369c66a7deaf"
+                                                         },
+                                                         {
+                                                             "Band":  "ALPHA_COHERENCE",
+                                                             "Frequency_Hz":  10,
+                                                             "AngularVel_Rad":  62.8319,
+                                                             "RotPhase_Deg":  227.92,
+                                                             "CycleLeafHash":  "6abd6b83f3329050cb57a6e0822e1d87bdf6ee197d43517fff1ca4e61c7ea66e"
+                                                         },
+                                                         {
+                                                             "Band":  "BETA_FOCUS",
+                                                             "Frequency_Hz":  20,
+                                                             "AngularVel_Rad":  125.6637,
+                                                             "RotPhase_Deg":  95.85,
+                                                             "CycleLeafHash":  "f6c05b794173c48b0d4234f67e28d5e45bd1f18831702d0d539ffa52ec6c3c3c"
+                                                         },
+                                                         {
+                                                             "Band":  "GAMMA_SYNTHESIS",
+                                                             "Frequency_Hz":  40,
+                                                             "AngularVel_Rad":  251.3274,
+                                                             "RotPhase_Deg":  191.7,
+                                                             "CycleLeafHash":  "e8e559cac4c9b9e920697e03abddcfffc0d1b7633b4ab552f997232bde3a3e58"
+                                                         }
+                                                     ],
+                               "Notary_Payload":  "JULES_NOTARY_V1|LATTICE:0xd73f80d71cdaf88d2991e8e3c59375af9edfa68de23317ae5eae611ebf5138b9|BIOCYCLE:0xc7aafc81c16384ba5429c50a661555304ac735972b776ec2e2825e68c22eaee9|QUARTZ_HZ:32768|UTC:2026-12-23T02:18:29Z",
+                               "Jules_Notary_Sig":  "6IDZqoAAb0NRjG9NZM2rd3LFehJekQJUzFgRWBybq4Ya+aNQciwdugG5c+JHsY6080jPkdqcEBiZs1mSYqVzQQ==",
+                               "Jules_Public_Key":  "RUNTMSAAAAABAS/2cgJKLMOE9newqQyXYVMPdpYMRliwAXeM7q/TirhwuZ/iQVyIoc3A6dQ5V2ZasmU993gIzX7KyW//+zn2"
+                           }
+}
