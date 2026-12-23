@@ -1,0 +1,184 @@
+﻿{
+    "protocol":  "PHICS-STROBE-1935",
+    "primaryHost":  "RobdoeNet.com",
+    "erc721Domain":  "ERC721.com",
+    "domainAnchor":  "aiagency101.pty",
+    "xyoResolution":  "aiagency101.xyo",
+    "witnessDomains":  [
+                           "robdoe.com",
+                           "robdertdoe.pw"
+                       ],
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-23T04:18:57.4786075Z",
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520",
+    "ecdsaP384Pub":  "454353333000000043215df58fb7e47d",
+    "ecdsaP384Sig":  "697430bf2f5df4df04ea670d81cb20e68363dd08e0d6910c1eafc068449f86a515a71656174485ff1ba4a4dc274bffd202baf3248024398056997980a6619b596e7ec668f7e96beb5e4c6aa74f9a374a9f796e6f60ee0a8cfcbe32cf7e129172",
+    "ecdsaP384Valid":  true,
+    "finalRoot512":  "1991b86a94af8ff493cc44f79748a3997f5798e3a37066b90ad59fac0849c3b0e196a2216d870007932aa87c65677869842a63843b141d119e19df2e66de4157",
+    "finalRoot256":  "36a86f6aeb86e8a3efdfe8284d515f957f65fbad23f753a8f3b4b106e407b74d",
+    "phaseWheel":  [
+                       "                            |                            ",
+                       "                            |                            ",
+                       "                    C   D   E    F                       ",
+                       "                B           |        @                   ",
+                       "             A              |                            ",
+                       "          9                 |                            ",
+                       "        8                   |                            ",
+                       "       7                    |                            ",
+                       "------6---------------------+----------------------------",
+                       "       5                    |                            ",
+                       "                            |                            ",
+                       "        4                   |                            ",
+                       "           3                |                            ",
+                       "              2             |                            ",
+                       "                 1          |                            ",
+                       "                            |                            ",
+                       "                            |                            "
+                   ],
+    "pulses":  [
+                   {
+                       "Pulse":  1,
+                       "TimeSec":  0.0625,
+                       "PositionX":  -0.15566684,
+                       "VelocityV":  -0.90149678,
+                       "StrobeRad":  -1.74178615,
+                       "Hamiltonian":  0.53568697,
+                       "FoldDigest":  "53fa7508f5507e1520698fec"
+                   },
+                   {
+                       "Pulse":  2,
+                       "TimeSec":  0.125,
+                       "PositionX":  -0.20820993,
+                       "VelocityV":  -0.77417206,
+                       "StrobeRad":  -1.83352486,
+                       "Hamiltonian":  0.53105838,
+                       "FoldDigest":  "2b50e859a3210301f0f5fbcc"
+                   },
+                   {
+                       "Pulse":  3,
+                       "TimeSec":  0.1875,
+                       "PositionX":  -0.25178645,
+                       "VelocityV":  -0.61559827,
+                       "StrobeRad":  -1.95904657,
+                       "Hamiltonian":  0.52785785,
+                       "FoldDigest":  "0c20c05263caa84ec3d4f891"
+                   },
+                   {
+                       "Pulse":  4,
+                       "TimeSec":  0.25,
+                       "PositionX":  -0.2846491,
+                       "VelocityV":  -0.43254758,
+                       "StrobeRad":  -2.15282781,
+                       "Hamiltonian":  0.52601878,
+                       "FoldDigest":  "7ef113fe24f3396edd0d7fe9"
+                   },
+                   {
+                       "Pulse":  5,
+                       "TimeSec":  0.3125,
+                       "PositionX":  -0.30550581,
+                       "VelocityV":  -0.23276238,
+                       "StrobeRad":  -2.49052412,
+                       "Hamiltonian":  0.52525665,
+                       "FoldDigest":  "af866c286c443574f893d8f1"
+                   },
+                   {
+                       "Pulse":  6,
+                       "TimeSec":  0.375,
+                       "PositionX":  -0.31357026,
+                       "VelocityV":  -0.02462821,
+                       "StrobeRad":  -3.06321228,
+                       "Hamiltonian":  0.52511818,
+                       "FoldDigest":  "a3e9306b7e156c352384e63d"
+                   },
+                   {
+                       "Pulse":  7,
+                       "TimeSec":  0.4375,
+                       "PositionX":  -0.30859122,
+                       "VelocityV":  0.18317782,
+                       "StrobeRad":  2.60589695,
+                       "Hamiltonian":  0.52505769,
+                       "FoldDigest":  "81796fba63fa361c26a9083c"
+                   },
+                   {
+                       "Pulse":  8,
+                       "TimeSec":  0.5,
+                       "PositionX":  -0.29085949,
+                       "VelocityV":  0.38204842,
+                       "StrobeRad":  2.22150029,
+                       "Hamiltonian":  0.52452744,
+                       "FoldDigest":  "e75db4b9ba4e4f41c6e96e9c"
+                   },
+                   {
+                       "Pulse":  9,
+                       "TimeSec":  0.5625,
+                       "PositionX":  -0.2611923,
+                       "VelocityV":  0.56380226,
+                       "StrobeRad":  2.00463008,
+                       "Hamiltonian":  0.52306709,
+                       "FoldDigest":  "ad697307d53d7e8fa742360f"
+                   },
+                   {
+                       "Pulse":  10,
+                       "TimeSec":  0.625,
+                       "PositionX":  -0.22089611,
+                       "VelocityV":  0.72102016,
+                       "StrobeRad":  1.86808327,
+                       "Hamiltonian":  0.52037796,
+                       "FoldDigest":  "96b37da8c2abb28ef01a8f5a"
+                   },
+                   {
+                       "Pulse":  11,
+                       "TimeSec":  0.6875,
+                       "PositionX":  -0.17170926,
+                       "VelocityV":  0.84734754,
+                       "StrobeRad":  1.77073218,
+                       "Hamiltonian":  0.51636962,
+                       "FoldDigest":  "e172099437da34ee77516ff2"
+                   },
+                   {
+                       "Pulse":  12,
+                       "TimeSec":  0.75,
+                       "PositionX":  -0.11572715,
+                       "VelocityV":  0.93775079,
+                       "StrobeRad":  1.69358477,
+                       "Hamiltonian":  0.51117196,
+                       "FoldDigest":  "e4ea260010fa808f29164037"
+                   },
+                   {
+                       "Pulse":  13,
+                       "TimeSec":  0.8125,
+                       "PositionX":  -0.05531316,
+                       "VelocityV":  0.98871723,
+                       "StrobeRad":  1.62668244,
+                       "Hamiltonian":  0.50511115,
+                       "FoldDigest":  "d58a583f671bd2be339ffc7a"
+                   },
+                   {
+                       "Pulse":  14,
+                       "TimeSec":  0.875,
+                       "PositionX":  0.00700103,
+                       "VelocityV":  0.99839084,
+                       "StrobeRad":  1.56378413,
+                       "Hamiltonian":  0.49865375,
+                       "FoldDigest":  "87315b5f0dcf3131bb7d89d1"
+                   },
+                   {
+                       "Pulse":  15,
+                       "TimeSec":  0.9375,
+                       "PositionX":  0.06862145,
+                       "VelocityV":  0.96663837,
+                       "StrobeRad":  1.49992543,
+                       "Hamiltonian":  0.49232856,
+                       "FoldDigest":  "32572063b330798822966227"
+                   },
+                   {
+                       "Pulse":  16,
+                       "TimeSec":  1,
+                       "PositionX":  0.12699964,
+                       "VelocityV":  0.89504371,
+                       "StrobeRad":  1.42984513,
+                       "Hamiltonian":  0.48663938,
+                       "FoldDigest":  "1991b86a94af8ff493cc44f7"
+                   }
+               ]
+}

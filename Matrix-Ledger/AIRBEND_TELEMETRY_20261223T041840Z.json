@@ -1,0 +1,19 @@
+﻿{
+    "telemetryType":  "ROBDOENET_AIRBEND_ATMOSPHERIC_WITNESS",
+    "feedSource":  "BoM_JSON",
+    "host":  "RobdoeNet.com",
+    "anchor":  "aiagency101.pty",
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-23T04:18:40.7312259Z",
+    "station":  "Sydney Airport",
+    "coordinates":  {
+                        "lat":  -33.9,
+                        "lon":  151.2
+                    },
+    "windDir":  "NE",
+    "windSpeedKmh":  48,
+    "windGustKmh":  67,
+    "pressureHpa":  1000.9,
+    "airTempC":  30.5,
+    "airRootHash":  "3751c52fa8860a3e0e458621f7c68d9a063ff9fe00879cda71e07cc3fa009ac2"
+}
